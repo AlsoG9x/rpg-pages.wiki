@@ -1,6 +1,6 @@
 **Nom:**  Maximillian  
 **Titre(s):**   Archiprete  
-**Faction:**  Eglise de Machin Bidule
+**Faction:**  Eglise de Machin Bidule  
 **Née/Mort:**  ?? - Bientot  
 **Powerlevel:**  ?
 
