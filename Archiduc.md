@@ -13,8 +13,8 @@
 **Perso. liés:**  
 * Empreur légitime de l'Empire de l'est (Protégé)
 * Reine mère des iles flottantes (Mère)
-* Archiduc millitaire (Frère)
-* Saint des estropiés (Frère)  
+* [Archiduc (Guerre)](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc_guerre) (Frère)
+* [Saint des estropiés](https://github.com/AlsoG9x/rpg-pages/wiki/Saint_des_estropies) (Frère)  
 
 
 **Obj. liés:**  
