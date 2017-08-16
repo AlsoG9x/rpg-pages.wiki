@@ -14,27 +14,27 @@
 * [Djigstra (l'Épéiste de)](https://github.com/AlsoG9x/rpg-pages/wiki/Djigstra)
 * [Dracul](https://github.com/AlsoG9x/rpg-pages/wiki/Dracul)
 ## E
-* Elfe et Loup Runique
-* Empereur de l'Est (Usurpateur)
-* Empereur de l'Est (Légitime)
-* Etudiant (le)
+* [Elfe et Loup Runique](https://github.com/AlsoG9x/rpg-pages/wiki/Elfe_Loup_Runique)
+* [Empereur de l'Est (Usurpateur)](https://github.com/AlsoG9x/rpg-pages/wiki/Usurpateur_Est)
+* [Empereur de l'Est (Légitime)](https://github.com/AlsoG9x/rpg-pages/wiki/Empreur_Est)
+* [Etudiant (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Etudiant)
 ## F
 * Filles/Soeurs de Dracul
 * Fille de l'Herboriste
 ## G
 ## H
-* Herboriste (l')
-* Higg
-* Hiro
+* [Herboriste (l' -  de Payhe)](https://github.com/AlsoG9x/rpg-pages/wiki/Herboriste)
+* [Higg](https://github.com/AlsoG9x/rpg-pages/wiki/Higg)
+* [Hiro](https://github.com/AlsoG9x/rpg-pages/wiki/Hiro)
 ## I
 ## J
-* Jack (Capt'n)
-* Jerico
+* [Jack (Capt'n)](https://github.com/AlsoG9x/rpg-pages/wiki/Jack)
+* [Jerico](https://github.com/AlsoG9x/rpg-pages/wiki/Jerico)
 ## K
-* Kog
-* Kalitas
+* [Kog](https://github.com/AlsoG9x/rpg-pages/wiki/Kog)
+* [Kalitas](https://github.com/AlsoG9x/rpg-pages/wiki/Kalistas)
 ## L
-* Lizzi
+* [Lizzi](https://github.com/AlsoG9x/rpg-pages/wiki/Lizzi)
 * Lucas
 ## M
 * Maitre de corvée (le)
