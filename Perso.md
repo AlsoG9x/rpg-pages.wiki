@@ -22,6 +22,7 @@
 * Jerico
 ## K
 * Kog
+* Kalitas
 ## L
 * Lizzi
 * Lucas
