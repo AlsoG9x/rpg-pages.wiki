@@ -59,7 +59,7 @@
 * Reine Mère
 * [Reve (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Reve)
 ## S
-* Saint des estropié
+* [Saint des estropiés](https://github.com/AlsoG9x/rpg-pages/wiki/Saint_des_estropies)
 * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
 * [Scribe (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Scribe)
 * [Syrio](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Perso))
