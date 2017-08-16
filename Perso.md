@@ -1,7 +1,7 @@
 # Liste _presque_ exhaustive des personnages d'Adelirium dans l'ordre alphabétique
 ## A
-* Archiduc de la guerre
-* Archiduc (le Notre)
+* [Archiduc (Guerre)](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc_guerre)
+* [Archiduc (Notre)](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc)
 * Archipretre Maximilian
 ## B
 * Buste (le)
