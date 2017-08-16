@@ -8,9 +8,10 @@
 * Dracul
 ## F
 * Filles/Soeurs de Dracul
+* Fille de l'Herboriste
 ## G
 ## H
-* Herboriste (*l*)
+* Herboriste (*l'*)
 * Higg
 ## I
 ## J
@@ -31,23 +32,34 @@
 * Pirates Mauves
 * Pirates de Ruby
 * Pirates d'Opal
+## Q
+## R
 * Radul
 * Reine Mère
-* Syrio
+## S
+* Saint des estropié
 * Saya
+* Syrio
+## T
 * Torrig
 * Triumvirat
+## U
+## V
+## W
+## X
+## Y
+## Z
 
-* Saint des estropié
 
 
-* Fille de l'Herboriste
+
+
 
 
 * Le Nain qui gere Lapiuta pour nous
 * Jack (Capt'n)
 
-* Le Maitre de corvée
+
 * Damien
 * Lucas
 * Épéiste de Djigstra
