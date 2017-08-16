@@ -1,4 +1,5 @@
 **Nom:** Raduscul (Radul pour les intimes)  
+**Race:** Humain  
 **Titre(s):** Saigneur Vampire  
 **Faction:** Vampires  
 **Née/Mort:** ?? - jamais  
