@@ -4,6 +4,7 @@
 * Archiduc (le Notre)
 * Archipretre Maximilian
 ## B
+* Buste (le)
 ## C
 * Chef des Wendigos (le)
 ## D
@@ -23,6 +24,7 @@
 ## H
 * Herboriste (l')
 * Higg
+* Hiro
 ## I
 ## J
 * Jack (Capt'n)
