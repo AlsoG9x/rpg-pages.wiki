@@ -63,7 +63,7 @@
 * Saya
 * Scribe (le)
 * Syrio
-* Sylas Vertécaille
+* Syllas Vertécaille
 ## T
 * Torrig
 * Triumvirat
