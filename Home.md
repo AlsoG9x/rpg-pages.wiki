@@ -9,7 +9,7 @@ Welcome to the rpg-pages wiki!
 - Jerico
 - Mog
 ## Lieux:
-*Payhe
-*Syrio
+- [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe)
+- Syrio
 ##
 
