@@ -1,4 +1,8 @@
-Welcome to the rpg-pages wiki!
+Bienvenue sur le wiki d'Adelirium (et ses déviances)  
+Ajouter un lien : 
+    [Nom de la Page](https://github.com/AlsoG9x/rpg-pages/wiki/Nom_de_la_Page)
+
+
 # Univers
 ## Personnages:
 - [Radul](https://github.com/AlsoG9x/rpg-pages/wiki/Radul)
