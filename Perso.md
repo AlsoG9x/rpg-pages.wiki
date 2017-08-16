@@ -37,17 +37,17 @@
 * [Lizzi](https://github.com/AlsoG9x/rpg-pages/wiki/Lizzi)
 * Lucas
 ## M
-* Maitre de corvée (le)
-* Mage (le - de Payhe)
-* Mathilda
-* Mog
-* Mulatier (le)
+* [Maitre de corvée (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Maitre_de_corvee)
+* [Mage (le - de Payhe)](https://github.com/AlsoG9x/rpg-pages/wiki/Mage_de_Payhe)
+* [Mathilda](https://github.com/AlsoG9x/rpg-pages/wiki/Mathilda)
+* [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)
+* [Mulatier (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Mulatier)
 ## N
 * Le Nain qui gere Lapiuta pour nous
-* Nicolas Flammel
-* Nefer
+* [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
+* [Nefer](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)
 ## O
-* Olivia Voldareine
+* [Olivia Voldareine](https://github.com/AlsoG9x/rpg-pages/wiki/Olivia_Voldareine)
 ## P
 * Papi grisebarbe
 * Pirates Mauves
@@ -55,17 +55,17 @@
 * Pirates d'Opal
 ## Q
 ## R
-* Radul
+* [Radul](https://github.com/AlsoG9x/rpg-pages/wiki/Radul)
 * Reine Mère
-* Reve (le)
+* [Reve (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Reve)
 ## S
 * Saint des estropié
-* Saya
-* Scribe (le)
-* Syrio
-* Syllas Vertécaille
+* [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
+* [Scribe (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Scribe)
+* [Syrio](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Perso))
+* [Syllas Vertécaille](https://github.com/AlsoG9x/rpg-pages/wiki/Syllas_Vertecaille)
 ## T
-* Torrig
+* [Torrig](https://github.com/AlsoG9x/rpg-pages/wiki/Torrig)
 * Triumvirat
 ## U
 ## V
@@ -74,5 +74,5 @@
 ## W
 ## X
 ## Y
-* Yeux Noir
+* [Yeux Noirs](https://github.com/AlsoG9x/rpg-pages/wiki/Yeux_Noirs)
 ## Z
