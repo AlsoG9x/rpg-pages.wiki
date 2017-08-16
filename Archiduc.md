@@ -1,4 +1,5 @@
 **Nom:** Archiduc  
+**Race:** Humain
 **Titre(s):** Archiduc  
 **Faction:** Famille royale des [Iles flottantes]()  
 **Née/Mort:**  ?? -  
