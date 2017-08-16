@@ -1,0 +1,1 @@
+#Liste _presque_ exhaustive des personnages d'Adelirium dans l'ordre alphabétique
