@@ -22,6 +22,7 @@
 * Filles/Soeurs de Dracul
 * Fille de l'Herboriste
 ## G
+* Gobelin porteur de Chance
 ## H
 * [Herboriste (l' -  de Payhe)](https://github.com/AlsoG9x/rpg-pages/wiki/Herboriste)
 * [Higg](https://github.com/AlsoG9x/rpg-pages/wiki/Higg)
