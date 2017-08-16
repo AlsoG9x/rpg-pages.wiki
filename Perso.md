@@ -2,17 +2,17 @@
 ## A
 * [Archiduc (Guerre)](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc_guerre)
 * [Archiduc (Notre)](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc)
-* Archipretre Maximilian
+* [Archipretre Maximillian](https://github.com/AlsoG9x/rpg-pages/wiki/Maximillian)
 ## B
-* Buste (le)
+* [Buste (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Buste)
 ## C
-* Chad
-* Chef des Wendigos (le)
+* [Chad](https://github.com/AlsoG9x/rpg-pages/wiki/Chad)
+* [Chef des Wendigos (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Chef_Wendigo)
 ## D
-* Damien
-* Diable (le)
-* Djigstra (l'Épéiste de)
-* Dracul
+* [Damien](https://github.com/AlsoG9x/rpg-pages/wiki/Damien)
+* [Diable (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Diable)
+* [Djigstra (l'Épéiste de)](https://github.com/AlsoG9x/rpg-pages/wiki/Djigstra)
+* [Dracul](https://github.com/AlsoG9x/rpg-pages/wiki/Dracul)
 ## E
 * Elfe et Loup Runique
 * Empereur de l'Est (Usurpateur)
