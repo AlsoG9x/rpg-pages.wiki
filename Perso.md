@@ -5,10 +5,15 @@
 * Archipretre Maximilian
 ## B
 ## C
+* Chef des Wendigos (le)
 ## D
 * Damien
 * Djigstra (l'Épéiste de)
 * Dracul
+## E
+* Elfe et Loup Runique
+* Empereur de l'Est (Usurpateur)
+* Empereur de l'Est (Légitime)
 ## F
 * Filles/Soeurs de Dracul
 * Fille de l'Herboriste
@@ -31,6 +36,7 @@
 * Mage (le - de Payhe)
 * Mathilda
 * Mog
+* Mulatier (le)
 ## N
 * Le Nain qui gere Lapiuta pour nous
 * Nicolas Flammel
@@ -49,12 +55,15 @@
 ## S
 * Saint des estropié
 * Saya
+* Scribe (le)
 * Syrio
 ## T
 * Torrig
 * Triumvirat
 ## U
 ## V
+* Vampire tueur de Vampire
+* Vieux à l'épée quete Wendigo
 ## W
 ## X
 ## Y
