@@ -14,7 +14,7 @@
 * Fille de l'Herboriste
 ## G
 ## H
-* Herboriste (*l'*)
+* Herboriste (l')
 * Higg
 ## I
 ## J
@@ -26,8 +26,8 @@
 * Lizzi
 * Lucas
 ## M
-* Maitre de corvée (*le*)
-* Mage (*le* de Payhe)
+* Maitre de corvée (le)
+* Mage (le - de Payhe)
 * Mathilda
 * Mog
 ## N
@@ -59,19 +59,3 @@
 ## Y
 * Yeux Noir
 ## Z
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
