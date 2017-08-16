@@ -1,4 +1,5 @@
 **Nom:**  
+**Race:**  
 **Titre(s):**   
 **Faction:**  
 **Née/Mort:**  
