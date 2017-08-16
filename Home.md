@@ -1,6 +1,8 @@
 Bienvenue sur le wiki d'Adelirium (et ses déviances)  
 Ajouter un lien pour "Nom de la Page":  
       \[Nom de la Page\]\(https://github.com/AlsoG9x/rpg-pages/wiki/Nom_de_la_Page)
+       test
+       test
 
 
 # Univers
