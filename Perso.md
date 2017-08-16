@@ -2,9 +2,12 @@
 ## A
 * Archiduc de la guerre
 * Archiduc (le Notre)
+* Archipretre Maximilian
 ## B
 ## C
 ## D
+* Damien
+* Djigstra (l'Épéiste de)
 * Dracul
 ## F
 * Filles/Soeurs de Dracul
@@ -15,21 +18,26 @@
 * Higg
 ## I
 ## J
+* Jack (Capt'n)
+* Jerico
 ## K
 * Kog
 ## L
 * Lizzi
+* Lucas
 ## M
 * Maitre de corvée (*le*)
 * Mage (*le* de Payhe)
 * Mathilda
 * Mog
 ## N
+* Le Nain qui gere Lapiuta pour nous
 * Nicolas Flammel
 * Nefer
 ## O
 * Olivia Voldareine
 ## P
+* Papi grisebarbe
 * Pirates Mauves
 * Pirates de Ruby
 * Pirates d'Opal
@@ -49,6 +57,7 @@
 ## W
 ## X
 ## Y
+* Yeux Noir
 ## Z
 
 
@@ -57,14 +66,12 @@
 
 
 
-* Le Nain qui gere Lapiuta pour nous
-* Jack (Capt'n)
 
 
-* Damien
-* Lucas
-* Épéiste de Djigstra
-* Papi grisebarbe
-* Archipretre Maximilian
-* Jerico
-* Yeux Noir
+
+
+
+
+
+
+
