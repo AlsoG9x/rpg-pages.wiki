@@ -20,6 +20,7 @@
 ## L
 * Lizzi
 ## M
+* Maitre de corvée (*le*)
 * Mage (*le* de Payhe)
 * Mathilda
 * Mog
