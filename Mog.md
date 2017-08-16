@@ -16,3 +16,5 @@
 
 **Obj. liés:**  
 * Libre
+* Le Masque
+* La Cape
