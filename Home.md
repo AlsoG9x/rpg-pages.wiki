@@ -15,6 +15,6 @@ Ajouter un lien pour "Nom de la Page":
 ## Lieux:
 - [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe)
 - [Syrio (Ville)](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Ville))
-## Evenements
+## Chronologie:
 - [Grande Guerre](https://github.com/AlsoG9x/rpg-pages/wiki/Grande_Guerre)
 
