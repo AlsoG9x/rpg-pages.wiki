@@ -4,34 +4,35 @@
 * Archiduc (le Notre)
 * Dracul
 * Filles/Soeurs de Dracul
+* Herboriste (*l*)
 * Higg
+* Kog
 * Lizzi
 * Nicolas Flammel
 * Nefer
+* Mage (*le* de Payhe)
+* Mathilda
 * Mog
 * Olivia Voldareine
 * Pirates Mauves
 * Pirates de Ruby
 * Pirates d'Opal
+* Radul
 * Reine Mère
 * Syrio
 * Saya
 * Torrig
 * Triumvirat
 
-
-
-
-
 * Saint des estropié
-* Radul
-* l'Herboriste
+
+
 * Fille de l'Herboriste
-* le Mage (de Payhe)
-* Mathilda
+
+
 * Le Nain qui gere Lapiuta pour nous
 * Jack (Capt'n)
-* Kog
+
 * Le Maitre de corvée
 * Damien
 * Lucas
