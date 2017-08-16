@@ -8,7 +8,7 @@
 ***
 
 **Personnalité:**  
-**Desc. Phys:**  Petite fille (de type loli) aux cheveux longs blanc recolorés en noir
+**Desc. Phys:**  Petite fille (de type loli) aux cheveux longs blanc recolorés en noir.  
 **Histoire:**  
 **Perso. liés:**  
 * Mog
