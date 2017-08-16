@@ -1,7 +1,7 @@
 Welcome to the rpg-pages wiki!
 # Univers
 ## Personnages:
-- [Redul](https://github.com/AlsoG9x/rpg-pages/wiki/Radul)
+- [Radul](https://github.com/AlsoG9x/rpg-pages/wiki/Radul)
 - [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
 - [Torrig](https://github.com/AlsoG9x/rpg-pages/wiki/Torrig)
 - [Nefer](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)
