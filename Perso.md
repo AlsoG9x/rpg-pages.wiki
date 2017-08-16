@@ -35,7 +35,7 @@
 * [Kalitas](https://github.com/AlsoG9x/rpg-pages/wiki/Kalistas)
 ## L
 * [Lizzi](https://github.com/AlsoG9x/rpg-pages/wiki/Lizzi)
-* Lucas
+* [Lucas](https://github.com/AlsoG9x/rpg-pages/wiki/Lucas)
 ## M
 * [Maitre de corvée (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Maitre_de_corvee)
 * [Mage (le - de Payhe)](https://github.com/AlsoG9x/rpg-pages/wiki/Mage_de_Payhe)
