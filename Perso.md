@@ -6,6 +6,7 @@
 ## B
 * Buste (le)
 ## C
+* Chad
 * Chef des Wendigos (le)
 ## D
 * Damien
