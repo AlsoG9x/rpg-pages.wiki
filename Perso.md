@@ -8,12 +8,14 @@
 * Chef des Wendigos (le)
 ## D
 * Damien
+* Diable (le)
 * Djigstra (l'Épéiste de)
 * Dracul
 ## E
 * Elfe et Loup Runique
 * Empereur de l'Est (Usurpateur)
 * Empereur de l'Est (Légitime)
+* Etudiant (le)
 ## F
 * Filles/Soeurs de Dracul
 * Fille de l'Herboriste
@@ -52,6 +54,7 @@
 ## R
 * Radul
 * Reine Mère
+* Reve (le)
 ## S
 * Saint des estropié
 * Saya
