@@ -17,7 +17,7 @@
 * [Elfe et Loup Runique](https://github.com/AlsoG9x/rpg-pages/wiki/Elfe_Loup_Runique)
 * [Empereur de l'Est (Usurpateur)](https://github.com/AlsoG9x/rpg-pages/wiki/Usurpateur_Est)
 * [Empereur de l'Est (Légitime)](https://github.com/AlsoG9x/rpg-pages/wiki/Empreur_Est)
-* [Etudiant (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Etudiant)
+* [Etudiant (l')](https://github.com/AlsoG9x/rpg-pages/wiki/Etudiant)
 ## F
 * Filles/Soeurs de Dracul
 * Fille de l'Herboriste
