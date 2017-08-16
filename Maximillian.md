@@ -1,5 +1,5 @@
 **Nom:**  Maximillian  
-**Race:** Humain (H)
+**Race:** Humain (H)  
 **Titre(s):**   Archiprete  
 **Faction:**  Eglise de Machin Bidule  
 **Née/Mort:**  ?? - Bientot  
