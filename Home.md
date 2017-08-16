@@ -11,7 +11,10 @@ Ajouter un lien pour "Nom de la Page":
 - [Nefer](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)
 - [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
 - [Jerico](https://github.com/AlsoG9x/rpg-pages/wiki/Jercio)
-- [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)
+- [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
+
+_voir [Liste des personnages d'Adelirium](https://github.com/AlsoG9x/rpg-pages/wiki/Perso)_
+
 ## Lieux:
 - [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe)
 - [Syrio (Ville)](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Ville))
