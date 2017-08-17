@@ -24,7 +24,7 @@
 * Pirates Mauves
 * Pirates de Ruby
 * Pirates d'Opal
-* Porteur de mangeuse
+* Porteur de montagne
 
 ## A
 * [Archiduc (Guerre)](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc_guerre)
