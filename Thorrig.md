@@ -1,4 +1,4 @@
-**Nom:** Torrig  
+**Nom:** Thorrig  
 **Race:** Nain  
 **Titre(s):**   
 **Faction:** La Guilde  
