@@ -7,7 +7,7 @@
 
 ***
 
-**Personnalité:** Peut parfois être un changelin qui essaie de se faire passer pour lui.
+**Personnalité:** Peut parfois être un changelin qui essaie de se faire passer pour lui.  
 **Desc. Phys:**  
 **Histoire:**  
 **Perso. liés:**  
