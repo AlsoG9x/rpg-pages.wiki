@@ -1,7 +1,7 @@
 **Nom:**  Dracul  
 **Race:** Vampire Originel  
 **Titre(s):** Saigneur Vampire   
-**Faction:** Vampires
+**Faction:** Vampires  
 **Née/Mort:**  
 **Powerlevel:**  
 
