@@ -1,7 +1,7 @@
-**Nom:**  
-**Race:**  
+**Nom:** ???
+**Race:** Elfe
 **Titre(s):**   
-**Faction:**  
+**Faction:** Guilde
 **Née/Mort:**  
 **Powerlevel:**  
 
@@ -9,8 +9,8 @@
 
 **Personnalité:**  
 **Desc. Phys:**  
-**Histoire:**  
+**Histoire:** À fusioner avec un Loup Runnique suite à une série d'expérience étranges.  
 **Perso. liés:**  
-
+* Le barbare (fiancé)
 
 **Obj. liés:**  
