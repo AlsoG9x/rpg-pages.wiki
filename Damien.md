@@ -1,16 +1,17 @@
-**Nom:**  
-**Race:**  
+**Nom:** Damien  
+**Race:** Humain-Chien (H)  
 **Titre(s):**   
-**Faction:**  
-**Née/Mort:**  
+**Faction:** Vampires  
+**Née/Mort:** ?? -   
 **Powerlevel:**  
 
 ***
 
 **Personnalité:**  
-**Desc. Phys:**  
+**Desc. Phys:** Peut se transformer en un gros chien noir.  
 **Histoire:**  
 **Perso. liés:**  
-
+* Radul (père)
+* Saya (soeur vampirique)
 
 **Obj. liés:**  
