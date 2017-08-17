@@ -22,6 +22,8 @@ _voir aussi [Liste des armes légendaires](https://github.com/AlsoG9x/rpg-pages/
 ### [Template Ville](https://github.com/AlsoG9x/rpg-pages/wiki/Template_Ville)  
 - [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe)
 - [Syrio (Ville)](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Ville))
+_voir [Liste des villes](https://github.com/AlsoG9x/rpg-pages/wiki/Liste-des-villes)_
+
 ## Chronologie:
 - [Grande Guerre](https://github.com/AlsoG9x/rpg-pages/wiki/Grande_Guerre)
 
