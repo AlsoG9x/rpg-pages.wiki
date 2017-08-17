@@ -1,9 +1,23 @@
 # Liste _presque_ exhaustive des personnages d'Adelirium dans l'ordre alphabétique
+* [perso de tobias]
+* [perso d'Adel]
+* [Femme possédée par un démon qui interceptait le courier]
+* [Chef des hommes des sables]
+* [Roi des elfes de Payhe]
+* [Les trois filles du roi]
+* [Le bras droit/messager du roi (a participé a l'enchère)]
+* [Joyellier (pas sur de l'orthographe)]
+* [Fils et apprenti du Joyellier]
+* [Architecte de Payhe]
+* [Satyre du cirque]
+* [Forgeron nain, sa famille]
+
 ## A
 * [Archiduc (Guerre)](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc_guerre)
 * [Archiduc (Notre)](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc)
 * [Archipretre Maximillian](https://github.com/AlsoG9x/rpg-pages/wiki/Maximillian)
 ## B
+* [Barbare (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Barbare)
 * [Buste (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Buste)
 ## C
 * [Chad](https://github.com/AlsoG9x/rpg-pages/wiki/Chad)
@@ -23,6 +37,7 @@
 * Fille de l'Herboriste
 ## G
 * Gobelin porteur de Chance
+* [Gege (ancien maire de Payhe)](https://github.com/AlsoG9x/rpg-pages/wiki/Gege)
 ## H
 * [Herboriste (l' -  de Payhe)](https://github.com/AlsoG9x/rpg-pages/wiki/Herboriste)
 * [Higg](https://github.com/AlsoG9x/rpg-pages/wiki/Higg)
@@ -38,9 +53,11 @@
 * [Lizzi](https://github.com/AlsoG9x/rpg-pages/wiki/Lizzi)
 * [Lucas](https://github.com/AlsoG9x/rpg-pages/wiki/Lucas)
 ## M
+* [Macha (perso de Sacha)](https://github.com/AlsoG9x/rpg-pages/wiki/Macha)
 * [Maitre de corvée (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Maitre_de_corvee)
 * [Mage (le - de Payhe)](https://github.com/AlsoG9x/rpg-pages/wiki/Mage_de_Payhe)
 * [Mathilda](https://github.com/AlsoG9x/rpg-pages/wiki/Mathilda)
+* [Meli](https://github.com/AlsoG9x/rpg-pages/wiki/Meli)
 * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)
 * [Mulatier (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Mulatier)
 ## N
@@ -54,6 +71,7 @@
 * Pirates Mauves
 * Pirates de Ruby
 * Pirates d'Opal
+* [Princesse](https://github.com/AlsoG9x/rpg-pages/wiki/Princesse)
 ## Q
 ## R
 * [Radul](https://github.com/AlsoG9x/rpg-pages/wiki/Radul)
@@ -63,10 +81,11 @@
 * [Saint des estropiés](https://github.com/AlsoG9x/rpg-pages/wiki/Saint_des_estropies)
 * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
 * [Scribe (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Scribe)
+* [Simon (nouveau capitaine de la garde)](https://github.com/AlsoG9x/rpg-pages/wiki/Simon)
 * [Syrio](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Perso))
 * [Syllas Vertécaille](https://github.com/AlsoG9x/rpg-pages/wiki/Syllas_Vertecaille)
 ## T
-* [Torrig](https://github.com/AlsoG9x/rpg-pages/wiki/Torrig)
+* [Thorrig](https://github.com/AlsoG9x/rpg-pages/wiki/Thorrig)
 * Triumvirat
 ## U
 ## V
