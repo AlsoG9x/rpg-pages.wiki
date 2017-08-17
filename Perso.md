@@ -25,12 +25,12 @@
 * Pirates de Ruby
 * Pirates d'Opal
 * Porteur de montagne
+* [Barbare (le)]
 
 ## A
 * [Archiduc (Guerre)](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc_guerre)
 * [Archiduc (Notre)](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc)
 ## B
-* [Barbare (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Barbare)
 * [Buste (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Buste)
 ## C
 * [Chad](https://github.com/AlsoG9x/rpg-pages/wiki/Chad)
