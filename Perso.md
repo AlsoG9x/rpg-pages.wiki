@@ -46,7 +46,7 @@
 ## N
 * Le Nain qui gere Lapiuta pour nous
 * [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
-* [Nefer](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)
+* [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)
 ## O
 * [Olivia Voldareine](https://github.com/AlsoG9x/rpg-pages/wiki/Olivia_Voldareine)
 ## P
