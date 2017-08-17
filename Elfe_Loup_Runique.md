@@ -1,7 +1,7 @@
-**Nom:** ???
-**Race:** Elfe
+**Nom:** ???  
+**Race:** Elfe  
 **Titre(s):**   
-**Faction:** Guilde
+**Faction:** Guilde  
 **Née/Mort:**  
 **Powerlevel:**  
 
