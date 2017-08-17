@@ -15,6 +15,7 @@ Ajouter un lien pour "Nom de la Page":
 - [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
 
 _voir [Liste des personnages d'Adelirium](https://github.com/AlsoG9x/rpg-pages/wiki/Perso)_
+
 _voir aussi [Liste des armes légendaires](https://github.com/AlsoG9x/rpg-pages/wiki/Liste-des-armes-l%C3%A9gendaires)_
 
 ## Lieux:
