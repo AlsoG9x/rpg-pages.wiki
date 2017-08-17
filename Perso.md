@@ -33,7 +33,6 @@
 * [Buste (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Buste)
 ## C
 * [Chad](https://github.com/AlsoG9x/rpg-pages/wiki/Chad)
-
 * [Cog](https://github.com/AlsoG9x/rpg-pages/wiki/Cog)
 ## D
 * [Damien](https://github.com/AlsoG9x/rpg-pages/wiki/Damien)
