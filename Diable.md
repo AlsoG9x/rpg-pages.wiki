@@ -1,15 +1,15 @@
-**Nom:**  
-**Race:**  
-**Titre(s):**   
-**Faction:**  
+**Nom:** Diable  
+**Race:** Infini  
+**Titre(s):**  
+**Faction:** Bouche d'Enfer, Démons (?)  
 **Née/Mort:**  
 **Powerlevel:**  
 
 ***
 
-**Personnalité:**  
+**Personnalité:** Toujours ennuyé et adore se divertir  
 **Desc. Phys:**  
-**Histoire:**  
+**Histoire:** Nous as donné Payhe dans une partie de Poker  
 **Perso. liés:**  
 
 
