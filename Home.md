@@ -8,7 +8,7 @@ Ajouter un lien pour "Nom de la Page":
 ### [Template Perso](https://github.com/AlsoG9x/rpg-pages/wiki/Template_Perso)  
 - [Radul](https://github.com/AlsoG9x/rpg-pages/wiki/Radul)
 - [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
-- [Torrig](https://github.com/AlsoG9x/rpg-pages/wiki/Torrig)
+- [Thorrig](https://github.com/AlsoG9x/rpg-pages/wiki/Thorrig)
 - [Nefer](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)
 - [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
 - [Jerico](https://github.com/AlsoG9x/rpg-pages/wiki/Jercio)
