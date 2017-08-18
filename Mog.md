@@ -2,7 +2,7 @@
 **Race:** Tiefflin  
 **Titre(s):** Maire de Payhe    
 **Faction:** Payhe, Guilde  
-**Née/Mort:**  
+**Née/Mort:** Il y a ~70 ans -  
 **Powerlevel:**  
 
 ***
