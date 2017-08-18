@@ -7,3 +7,5 @@
 * Château de la Reine Mère
 * Village d'où on est parti pour les îles flotantes
 * Village d'où on est parti pour le temple de Furie
+* Capital de l'Empire de l'est
+* Cygil (dans l'autre dimension -  Orthographe?)
