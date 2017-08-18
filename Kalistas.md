@@ -1,7 +1,7 @@
-**Nom:**  
-**Race:**  
-**Titre(s):**   
-**Faction:**  
+**Nom:** Kalitas  
+**Race:** Humain/Demi-démon (?)  
+**Titre(s):**    
+**Faction:** 
 **Née/Mort:**  
 **Powerlevel:**  
 
@@ -11,6 +11,6 @@
 **Desc. Phys:**  
 **Histoire:**  
 **Perso. liés:**  
-
+* Père Démon chelou (père)  
 
 **Obj. liés:**  
