@@ -1,0 +1,17 @@
+**Nom:**  
+**Race:**  
+**Titre(s):** Roi des Pirates Mauves  
+**Faction:**  Pirates Mauves
+**Née/Mort:**  
+**Powerlevel:**  
+
+***
+
+**Personnalité:**  
+**Desc. Phys:**  
+**Histoire:**  
+**Perso. liés:**  
+Roi d'Opale
+
+**Obj. liés:**  
+[Maelestrom](https://github.com/AlsoG9x/rpg-pages/wiki/Maelestrom)
