@@ -92,6 +92,7 @@
 * [Thorrig](https://github.com/AlsoG9x/rpg-pages/wiki/Thorrig)
 ## U
 ## V
+* [Vlad, Roi des Pirates Mauves](https://github.com/AlsoG9x/rpg-pages/wiki/Vlad_(Mauve))
 ## W
 ## X
 ## Y
