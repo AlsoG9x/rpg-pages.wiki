@@ -1,7 +1,7 @@
 **Nom:**  
 **Race:**  
 **Titre(s):** Roi des Pirates Mauves  
-**Faction:**  Pirates Mauves
+**Faction:**  Pirates Mauves 
 **Née/Mort:**  
 **Powerlevel:**  
 
