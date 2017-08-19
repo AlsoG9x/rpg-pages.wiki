@@ -1,3 +1,4 @@
+#Titre Vlad, Roi des Pirates Mauves
 **Nom:**  
 **Race:**  
 **Titre(s):** Roi des Pirates Mauves  
@@ -11,7 +12,7 @@
 **Desc. Phys:**  
 **Histoire:**  
 **Perso. liés:**  
-* Roi d'Opale
+Roi d'Opale
 
 **Obj. liés:**  
-* [Maelestrom](https://github.com/AlsoG9x/rpg-pages/wiki/Maelestrom)
+[Maelestrom](https://github.com/AlsoG9x/rpg-pages/wiki/Maelestrom)
