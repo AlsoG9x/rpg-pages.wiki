@@ -11,7 +11,7 @@
 **Desc. Phys:**  
 **Histoire:**  
 **Perso. liés:**  
-Roi d'Opale
+* Roi d'Opale
 
 **Obj. liés:**  
-[Maelestrom](https://github.com/AlsoG9x/rpg-pages/wiki/Maelestrom)
+* [Maelestrom](https://github.com/AlsoG9x/rpg-pages/wiki/Maelestrom)
