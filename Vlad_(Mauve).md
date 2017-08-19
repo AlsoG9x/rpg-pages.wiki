@@ -1,4 +1,4 @@
-# Titre Vlad, Roi des Pirates Mauves
+# Vlad, Roi des Pirates Mauves
 **Nom:**  Vlad
 **Race:**  
 **Titre(s):** Roi des Pirates Mauves  
