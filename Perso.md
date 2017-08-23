@@ -1,4 +1,7 @@
 # Liste _presque_ exhaustive des personnages d'Adelirium dans l'ordre alphabétique
+* [Galio]
+* [Melinda]
+* [Hette]
 * [perso de tobias]
 * [perso d'Adel]
 * [Femme possédée par un démon qui interceptait le courier]
