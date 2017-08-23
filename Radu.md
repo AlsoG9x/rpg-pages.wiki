@@ -1,4 +1,4 @@
-**Nom:** Raduscul (Radul pour les intimes)  
+**Nom:** Raduscul (Radu pour les intimes)  
 **Race:** Humain  
 **Titre(s):** Saigneur Vampire  
 **Faction:** Vampires  
