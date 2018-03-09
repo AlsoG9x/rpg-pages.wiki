@@ -1,7 +1,7 @@
 # Liste _presque_ exhaustive des personnages d'Adelirium dans l'ordre alphabétique
 * [Galio]
 * [Melinda]
-* [Hette]
+* [Hette] - Antipaladin, à récemment perdu un bras
 * [perso de tobias]
 * [perso d'Adel]
 * [Femme possédée par un démon qui interceptait le courier]
@@ -19,6 +19,8 @@
 * [Empereur de l'Est (Usurpateur)](https://github.com/AlsoG9x/rpg-pages/wiki/Usurpateur_Est)
 * [Empereur de l'Est (Légitime)](https://github.com/AlsoG9x/rpg-pages/wiki/Empreur_Est)
 * Filles/Soeurs de Dracul
+  * Deux vieilles soeurs de Radou
+  * Une jeune soeur
 * Fille de l'Herboriste
 * Le Nain qui gere Lapiuta pour nous
 * Vampire tueur de Vampire
