@@ -8,8 +8,8 @@
 
 * Lieux
   * Région de Payhe
-    * Payhe
-    * Syrio
+    * [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe)
+    * [Syrio](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Ville))
 
 
 * Evènements
