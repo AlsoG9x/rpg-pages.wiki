@@ -1,0 +1,1 @@
+Liste des personnages de la guilde
