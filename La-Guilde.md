@@ -1,10 +1,11 @@
 # Guilde
 ## Liste des personnages de la guilde
+* Le groupe  
+  * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
+  * [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)  
+  * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)  
 * Higg
 * Nicolas Flammel
-* Saya
-* Nergal
-* Mog
 * Elfe loup runique
 * Barbare
 * Thorrig
