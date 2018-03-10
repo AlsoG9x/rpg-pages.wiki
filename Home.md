@@ -6,7 +6,7 @@ Infodump : plein d'infos pas encore triées mais à trier, placées pour pas qu'
 [To-do list](https://github.com/AlsoG9x/rpg-pages/wiki/To-do-list)
 
 # Univers
-## Personnages:
+## Personnages :
 ### [Template Perso](https://github.com/AlsoG9x/rpg-pages/wiki/Template_Perso)  
 - [Radul](https://github.com/AlsoG9x/rpg-pages/wiki/Radul)
 - [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
@@ -20,14 +20,14 @@ _voir [Liste des personnages d'Adelirium](https://github.com/AlsoG9x/rpg-pages/w
 
 _voir aussi [Liste des armes légendaires](https://github.com/AlsoG9x/rpg-pages/wiki/Liste-des-armes-l%C3%A9gendaires)_
 
-## Lieux:
+## Lieux :
 ### [Template Ville](https://github.com/AlsoG9x/rpg-pages/wiki/Template_Ville)  
 - [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe)
 - [Syrio (Ville)](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Ville))
 
 _voir [Liste des villes](https://github.com/AlsoG9x/rpg-pages/wiki/Liste-des-villes)_
 
-## Chronologie:
+## Evènements :
 - [Grande Guerre](https://github.com/AlsoG9x/rpg-pages/wiki/Grande_Guerre)
 - [Chute des îles flotantes](https://github.com/AlsoG9x/rpg-pages/wiki/Chute-des-%C3%AEles-flotantes)
 
