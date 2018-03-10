@@ -1,4 +1,4 @@
-**Nom:**  lona
+**Nom:**  Ilona
 **Race:**  Léonin
 **Titre(s):**   
 **Faction:**  Ordre de la Lumière
