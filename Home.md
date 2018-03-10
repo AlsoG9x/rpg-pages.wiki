@@ -1,6 +1,7 @@
 Bienvenue sur le wiki d'Adelirium (et ses déviances)  
 Ajouter un lien pour "Nom de la Page":  
 > \[Nom de la Page\]\(https://github.com/AlsoG9x/rpg-pages/wiki/Nom_de_la_Page)  
+
 Tag infodump : les tags ouvrant et fermant /infodump/ et \infodump\ sont utilisé pour déterminer quelle partie de l'article est juste un tas d'information pas encore triées  
 
 
