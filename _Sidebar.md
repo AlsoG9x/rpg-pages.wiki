@@ -1,4 +1,4 @@
- * Personnes
+ * [Personnes](https://github.com/AlsoG9x/rpg-pages/wiki/Perso)
    * Le groupe
     * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
     * [Nefer](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)  
