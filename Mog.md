@@ -1,4 +1,4 @@
-**Nom:** Mog  
+**Nom:** Mog, Onir, Le Corbeau  
 **Race:** Tiefflin  
 **Titre(s):** Maire de Payhe    
 **Faction:** Payhe, Guilde  
@@ -13,8 +13,11 @@
 **Perso. liés:**  
 * Nefer  
 * Saya  
+* Libre
 
 **Obj. liés:**  
-* Libre
 * Le Masque
 * La Cape
+
+**Langues:**
+Commun, draw, abyssal, runique, base de démonique, base de la langue du monde de haine
