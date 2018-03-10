@@ -1,4 +1,4 @@
-**Nom:**  
+> **Nom:**  
 **Race:**  
 **Titre(s):**   
 **Faction:**  
