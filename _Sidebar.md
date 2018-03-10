@@ -5,6 +5,7 @@
     * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)  
   * La Guilde
     * [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
+  * [Armes légendaires](https://github.com/AlsoG9x/rpg-pages/wiki/Liste-des-armes-l%C3%A9gendaires)
 
 * Lieux
   * Région de Payhe
