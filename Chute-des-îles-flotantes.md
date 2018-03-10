@@ -1,3 +1,4 @@
+Infodump, à vérifier/recouper/compléter/trier  
 * Village port avec mecs shady qui nous surveillaient
 * Traversée, bataille sur le pont avec filets et mec esprit et fille cheveux rouge/feu (pas sur)
 * Arrivée, moment avec Archiduc
