@@ -1,7 +1,7 @@
 **Nom:** Nergal  
 **Race:** Sorcelame  
-**Titre(s):** Chef des armées de Payhe 
-**Métier/Seconde formation:**Rune mage  
+**Titre(s):** Chef des armées de Payhe  
+**Métier/Seconde formation:** Rune mage  
 **Faction:** Payhe, Guilde, Ordre de la lumière   
 **Née/Mort:**  
 **Powerlevel:**  
