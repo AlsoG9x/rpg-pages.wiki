@@ -74,7 +74,6 @@
 * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)
 * [Mulatier (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Mulatier)
 ## N
-
 * [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
 * [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)
 ## O
@@ -87,6 +86,7 @@
 * [Radul](https://github.com/AlsoG9x/rpg-pages/wiki/Radul)
 * Reine Mère
 * [Reve (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Reve)
+* Roi Pêcher (le)
 ## S
 * [Saint des estropiés](https://github.com/AlsoG9x/rpg-pages/wiki/Saint_des_estropies)
 * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
@@ -94,6 +94,7 @@
 * [Simon (nouveau capitaine de la garde)](https://github.com/AlsoG9x/rpg-pages/wiki/Simon)
 * [Syrio](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Perso))
 * [Syllas Vertécaille](https://github.com/AlsoG9x/rpg-pages/wiki/Syllas_Vertecaille)
+* Sorcière de l'ouest
 ## T
 * [Thorrig](https://github.com/AlsoG9x/rpg-pages/wiki/Thorrig)
 ## U
