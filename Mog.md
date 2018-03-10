@@ -1,7 +1,7 @@
 **Nom:** Mog, Onir, Le Corbeau  
 **Race:** Tiefflin  
 **Titre(s):** Maire de Payhe    
-**Faction:** Payhe, Guilde  
+**Faction:** [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe), [Guilde](https://github.com/AlsoG9x/rpg-pages/wiki/La_Guilde)  
 **Née/Mort:** Il y a ~70 ans -  
 **Powerlevel:**  
 
@@ -11,9 +11,9 @@
 **Desc. Phys:**  
 **Histoire:**  
 **Perso. liés:**  
-* Nefer  
-* Saya  
-* Libre
+* [Nefer](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)
+* [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
+* [Libre](https://github.com/AlsoG9x/rpg-pages/wiki/Libre)
 
 **Obj. liés:**  
 * Le Masque
