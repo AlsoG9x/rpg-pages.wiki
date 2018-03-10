@@ -10,16 +10,32 @@
 **Personnalité:**  
 **Desc. Phys:**  Petite fille (de type loli) aux cheveux longs blanc recolorés en noir. 1m49.  
 **Histoire:**  
-**Perso. liés:**  
-* Mog
-* Nefer
-* Syrio
-* Radu
-* Damian
-* Luka
-* Princesse
-* Meli
-* Thorrig
-* Cog
+**Relations :**  
+* Le Grouoe
+  * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)
+  * Libre  
+  * [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)
+  * Mangeuse  
+* Compagnonnes de voyage
+  * Furie
+  * Colère  
+  * Haine
+* Vampires côté Dracul
+  * Radu(l)
+  * Damian
+  * Luka
+  * Princesse
+  * Meli
+* Potes
+  * Thorrig
+  * Cog
+  * Syrio
+  * Empereur légitime
+  * Le mec qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Cirno
+  * La bête qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Letty
 
 **Obj. liés:**  
+* Sac qui contient un escpace de 5*5*5
+  * 1m³ d'eau
+* Le Tueur d'Ours (Révolver légendaire qui peut percer un ours et même plusieurs ours mis en ligne)  
+* Bénédiction de l'arbre (des vêtements cools)  
