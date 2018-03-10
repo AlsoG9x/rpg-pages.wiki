@@ -15,6 +15,7 @@ Infodump : plein d'infos pas encore triées mais à trier, placées pour pas qu'
 - [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
 - [Jerico](https://github.com/AlsoG9x/rpg-pages/wiki/Jercio)
 - [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
+- [Tohha](https://github.com/AlsoG9x/rpg-pages/wiki/Tohha)
 
 _voir [Liste des personnages d'Adelirium](https://github.com/AlsoG9x/rpg-pages/wiki/Perso)_
 
