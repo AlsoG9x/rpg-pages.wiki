@@ -15,6 +15,7 @@
 
 
 * Evènements
+  * Conseil des sages
   * Arc Pirates
     * Mauve à Payhe
     * Ile
