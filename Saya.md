@@ -35,7 +35,7 @@
   * La bête qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Letty
 
 **Inventaire :**  
-* Sac qui contient un escpace de 5*5*5
+* Sac qui contient un escpace de 5\*5\*5
   * 1m³ d'eau
   * Cafetière à l'italienne
   * Café
