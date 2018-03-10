@@ -11,7 +11,7 @@ Infodump : plein d'infos pas encore triées mais à trier, placées pour pas qu'
 - [Radul](https://github.com/AlsoG9x/rpg-pages/wiki/Radul)
 - [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
 - [Thorrig](https://github.com/AlsoG9x/rpg-pages/wiki/Thorrig)
-- [Nefer](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)
+- [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)
 - [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
 - [Jerico](https://github.com/AlsoG9x/rpg-pages/wiki/Jercio)
 - [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
