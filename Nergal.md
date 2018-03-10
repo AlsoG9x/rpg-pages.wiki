@@ -10,7 +10,8 @@
 
 **Personnalité:**  
 **Desc. Phys:** Yeux de mutant, Marque de l'ordre de la Lumière sur le bras gauche, Cheveux Blanc, Grand chapeau, Lunettes teintée de couleur Bleue, Cape de voyage bleue nuit/pétrole  
-**Histoire:** Ayant été pris a part par les membres de l'ordre des sorcelames à sa plus tendre enfance, il a bénéficié de leurs formation.
+**Histoire:** Ayant été pris a part par les membres de l'ordre des sorcelames à sa plus tendre enfance, il a bénéficié de leurs formation.  
+  
 **Perso. liés:**  
 * [Mangeuse](https://github.com/AlsoG9x/rpg-pages/wiki/Mangeuse)  
 * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
