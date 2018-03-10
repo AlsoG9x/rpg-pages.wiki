@@ -20,3 +20,14 @@ Encore plus recement la ville fut l'un des premier siège d'un hall de la Guilde
 **Chef des Armées:** [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)  
 **Chef de la Guarde:** Le Mec avec l'hypogriffe dont j'oublie tout le temps le nom  
 **Chef du service de renseignement:** [Syrio (Perso)](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Perso)) 
+
+**Personnages importants:**
+* Capitaine Jack (mort)
+* Cyrio
+* Lizzy
+* Mage de Payhe
+* Mathilda
+* Veille aux lettres
+* Herboriste (et sa fille)
+* Joyaulier (et son fils)
+* Nains (promis pour la forge)
