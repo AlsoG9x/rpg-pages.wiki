@@ -1,5 +1,5 @@
-* Personnes
-  * Le groupe
+ * Personnes
+   * Le groupe
     * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
     * [Nefer](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)  
     * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)  
