@@ -55,6 +55,7 @@
 * [Higg](https://github.com/AlsoG9x/rpg-pages/wiki/Higg)
 * [Hiro](https://github.com/AlsoG9x/rpg-pages/wiki/Hiro)
 ## I
+* [Ilona]
 ## J
 * [Jack (Capt'n)](https://github.com/AlsoG9x/rpg-pages/wiki/Jack)
 * [Jerico](https://github.com/AlsoG9x/rpg-pages/wiki/Jerico)
