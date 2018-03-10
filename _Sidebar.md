@@ -1,11 +1,27 @@
 * Personnes
   * Le groupe
     * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
-    * 
+    * [Nefer](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)  
     * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)  
   * La Guilde
+    * [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
 
 * Lieux
+  * Région de Payhe
+    * Payhe
+    * Syrio
 
 
 * Evènements
+  * Arc Pirates
+    * Mauve à Payhe
+    * Ile
+    * Emeraude
+    * Rubis
+  * Wendigos
+    * Urba Grande
+    * Villages
+    * Prise de la ville/résolution
+  * Iles flotantes
+  * Exode
+  * Reconquête de l'Est
