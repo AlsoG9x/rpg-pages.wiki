@@ -68,6 +68,7 @@
 * [Macha (perso de Sacha)](https://github.com/AlsoG9x/rpg-pages/wiki/Macha)
 * [Maitre de corvée (le)](https://github.com/AlsoG9x/rpg-pages/wiki/Maitre_de_corvee)
 * [Mage (le - de Payhe)](https://github.com/AlsoG9x/rpg-pages/wiki/Mage_de_Payhe)
+* [Mangeuse](https://github.com/AlsoG9x/rpg-pages/wiki/Mangeuse)
 * [Mathilda](https://github.com/AlsoG9x/rpg-pages/wiki/Mathilda)
 * [Archipretre Maximillian](https://github.com/AlsoG9x/rpg-pages/wiki/Maximillian)
 * [Meli](https://github.com/AlsoG9x/rpg-pages/wiki/Meli)
