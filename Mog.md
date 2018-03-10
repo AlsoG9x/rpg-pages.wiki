@@ -11,7 +11,7 @@
 **Desc. Phys:**  
 **Histoire:**  
 **Perso. liés:**  
-* [Nefer](https://github.com/AlsoG9x/rpg-pages/wiki/Nefer)
+* [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)
 * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
 * [Libre](https://github.com/AlsoG9x/rpg-pages/wiki/Libre)
 
