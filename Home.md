@@ -2,7 +2,7 @@ Bienvenue sur le wiki d'Adelirium (et ses déviances)
 Ajouter un lien pour "Nom de la Page":  
 > \[Nom de la Page\]\(https://github.com/AlsoG9x/rpg-pages/wiki/Nom_de_la_Page)  
 
-Infodump : plein d'infos pas encore triées mais à trier, placées pour pas qu'on les oublies/avancer le travail
+Infodump : plein d'infos pas encore triées mais à trier, placées pour pas qu'on les oublies/avancer le travail  
 [To-do list](https://github.com/AlsoG9x/rpg-pages/wiki/To-do-list)
 
 # Univers
