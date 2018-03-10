@@ -43,4 +43,4 @@
 * Le Tueur d'Ours (Révolver légendaire qui peut percer un ours et même plusieurs ours mis en ligne)  
 * Bénédiction de l'arbre (des vêtements cools)  
 
-**Compétences : **
+**Compétences :**
