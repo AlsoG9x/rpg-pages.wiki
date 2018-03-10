@@ -1,7 +1,7 @@
 **Nom:**  Saya  
 **Race:**  Humain (F)  
 **Titre(s):** Premier ministre de Payhe/Ministre du progrès des Trois Cités  
-**Faction:** Payhe, Guilde, Vampires, Druides  
+**Faction:** Groupe, Vampires, Guilde, Payhe, Druides  
 **Née/Mort:**  
 **Powerlevel:**  
 
@@ -34,8 +34,13 @@
   * Le mec qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Cirno
   * La bête qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Letty
 
-**Obj. liés:**  
+**Inventaire :**  
 * Sac qui contient un escpace de 5*5*5
   * 1m³ d'eau
+  * Cafetière à l'italienne
+  * Café
+  * Quelques litres d'alcool
 * Le Tueur d'Ours (Révolver légendaire qui peut percer un ours et même plusieurs ours mis en ligne)  
 * Bénédiction de l'arbre (des vêtements cools)  
+
+**Compétences :+1: **
