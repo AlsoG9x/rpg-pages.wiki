@@ -1,4 +1,4 @@
-**Nom:**Mangeuse  
+**Nom:** Mangeuse  
 **Eléments:** Feu / Sangromancie  
 **Taux de Symbiose:** environ 50%  
 
