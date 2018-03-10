@@ -22,6 +22,6 @@
     * Urba Grande
     * Villages
     * Prise de la ville/résolution
-  * Iles flotantes
+  * [Iles flotantes](https://github.com/AlsoG9x/rpg-pages/wiki/Chute-des-%C3%AEles-flotantes)
   * Exode
   * Reconquête de l'Est
