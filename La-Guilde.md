@@ -4,6 +4,7 @@
   * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
   * [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)  
   * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)  
+
 * Higg
 * Nicolas Flammel
 * Elfe loup runique
