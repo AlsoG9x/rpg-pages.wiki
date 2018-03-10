@@ -1,4 +1,4 @@
-**Nom:** Nefer  
+**Nom:** Nergal  
 **Race:** Sourcelame  
 **Titre(s):** Chef des armées de Payhe  
 **Faction:** Payhe, Guilde  
