@@ -11,6 +11,7 @@
 \*\*Desc. Phys:\*\*  
 \*\*Histoire:\*\*  
 \*\*Perso. liés:\*\*  
+\*\*Lieux de vie:\*\*
 
 
 \*\*Obj. liés:\*\*  
