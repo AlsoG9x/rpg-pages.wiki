@@ -14,3 +14,4 @@
 * [Victoire](https://github.com/AlsoG9x/rpg-pages/wiki/Victoire)
 * [Epées du Gémaux (les)](https://github.com/AlsoG9x/rpg-pages/wiki/Epees_du_Gemaux)
 * [Chance (Gobelin)](https://github.com/AlsoG9x/rpg-pages/wiki/Chance)
+* Verité
