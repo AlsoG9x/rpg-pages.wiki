@@ -49,8 +49,16 @@
 
 **Compétences :**
 * Naturelles
-* Héritage vampirique
-
+  * Affinité naturelle avec la glace/la magie de glace (?)
+* Héritage vampirique (1/3/1)
+  * Capacité physique accrues (force, vitesse, sens)
+  * Affinité avec la glace/magie de glace renforcée
+  * Affinité avec le sang/la sangromancie
+  * Capacités de divination (type feeling général (pas sur que ça soit vampirique)
+  * Hypnose
+  * 20 en transformation, à implémenter
+* A trier
+  * Pouvoir du diademe du sommeil (sur cible conscentente, fait dormir le temps voulu)
 **Langues :**
 * Commun
 * Druidique
