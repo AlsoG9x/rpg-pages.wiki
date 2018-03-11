@@ -25,13 +25,14 @@ Il participa aux enchères, venu avec 4 esclaves zombies. Il fut poussé par le 
 * ???  
 Le Groupe intercepta son convoi afin de récupérer de ses achats aux enchères. Il tenta de s'aider d'un Djin de vent, mais, Le Groupe bénéficiant de la bénédiction du Vent du Nord, le Djin les rejoigna. Il réussi à s'enfuir malgré que Mog porte un énorme coup à son culte.
 * Libération d'Olivia Voldareine  
-Il tenta d'empêcher Le Groupe de briser le champ de protection établi par son église à l'aide d'un des généraux de la Bouche d'Enfer s'apparentant à la putréfaction. Ce sera ce dernier qui le tuera pour la première fois, mort qui déstabilisera grandement son esprit.
+Il tenta d'empêcher Le Groupe de briser le champ de protection (voile ou linceul selon les terme du MJ, voile je crois) établi par son église à l'aide d'un des généraux de la Bouche d'Enfer, le Vieux putride, s'apparentant à la putréfaction. Ce sera ce dernier qui le tuera pour la première fois, mort qui déstabilisera grandement son esprit.
 * Exode des habitants des îles  
-Il fut réincarné sous forme de spectre à une date inconnue par un autre archiprêtre, un puissant nécromancien. Lors de la prise de la ville de son culte par Le Groupe, Chad, l'ami de Thorigg et son fils ; il fut finalement libéré par l'Arbre.
+Il fut réincarné sous forme de spectre à une date inconnue par un autre archiprêtre, un puissant nécromancien. Lors de la prise de la ville de son culte par Le Groupe, Hette, Chad, l'ami de Thorigg et son fils ; il fut finalement libéré par l'Arbre.
 
 
 Infodump  
-Il a eu des différents avec Saya (avant les enchères et durant les enchères) puis avec le Groupe tout entier. Il finira par mourrir dévorer par un ver géant (??) durant l'arc d'Olivia Voldareine. Il fut cependant rammené sous forme d'esprit dans sa ville (nom ??) par un autre archiprête de son église étant nécromancian. Son esprit fut libérer grâce au pouvoir de l'Arbre durant l'attaque de sa ville par le groupe.
+Comment est-il mort précisement ?
+À l'occasion de l'attaque de ville, l'archiprête nécromancien est mort et Chad s'est changé en dragon pour se battre contre un avatar du vide que la ville prenait pour une divinité de leur église. Il réussit à l'envoyer dans la mer mais y perdit une dent.
 
 **Perso. liés:**  
 * Archiprètre nécromancien  
@@ -43,5 +44,4 @@ Il a eu des différents avec Saya (avant les enchères et durant les enchères) 
 **A ajouter**
 * Nom de l'ami de Thorigg  
 * Nom de l'archiprêtre nécromancien  
-* Nom du général de l'armée des enfer  
 * Ajout et édition des liens
