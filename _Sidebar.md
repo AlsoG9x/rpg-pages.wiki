@@ -6,11 +6,11 @@
   * [La Guilde](https://github.com/AlsoG9x/rpg-pages/wiki/La-Guilde)
     * [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
   * [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe)
-  * [Armes légendaires](https://github.com/AlsoG9x/rpg-pages/wiki/Liste-des-armes-l%C3%A9gendaires)
+  * [Armes légendaires](https://github.com/AlsoG9x/rpg-pages/wiki/Liste-des-armes-l%C3%A9gendaires)  
 * Lieux
   * Région de Payhe
     * [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe)
-    * [Syrio](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Ville))
+    * [Syrio](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Ville))  
 * Evènements
   * Conseil des sages
   * Arc Pirates
