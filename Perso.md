@@ -1,9 +1,15 @@
 # Liste _presque_ exhaustive des personnages d'Adelirium dans l'ordre alphabétique
-* [Galio]
-* [Melinda]
+* Montag - Vampire avec deux bras mécaniques sur les iles flottante, contact de Luka
+* Gamate - Dragonne d'Olivia
+* Séoman - Monde de haine, glace
+* Ardrayas - ??
+* Éric - monde de haine ??
+* [Galio] Mage de terre
+* [Melinda] Mage de terre
 * [Hette] - Antipaladin, à récemment perdu un bras
 * [perso de tobias]
 * [perso d'Adel]
+* Menestrel tireur d'élite - Celui qui avait la fiole
 * [Femme possédée par un démon qui interceptait le courier]
 * [Chef des hommes des sables]
 * [Roi des elfes de Payhe]
