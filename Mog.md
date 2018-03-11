@@ -7,9 +7,12 @@
 
 ***
 
-**Personnalité:** Chaotique Neutre  
-**Desc. Phys:**  
+**Personnalité:** Chaotique Neutre, charismatique, prédateur sexuel, aime l'oppulence de sa nouvelle richesse  
+
+**Desc. Phys:**  Mog est un Tiefllin, il possède donc des cornes enroulés sur le haut du crane, un teint gris/rouge assez différent de celui est humains, une queue et des ongles légèrement pointu telle des griffes. Ben qu'il puisse parraitre monsteux aux premiers abords, son charisme lui permet quand même d'entrenir des relations avec les humains. Il ne s'habille qu'avec des tenus sur mesure qui doivent être à la fois être classieuses et ne pas restreindre sa liberté de mouvement.
+
 **Histoire:**  
+
 **Perso. liés:**  
 * Groupe:  
     * [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)
