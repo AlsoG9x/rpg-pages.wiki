@@ -8,7 +8,7 @@
 ***
 
 **Personnalité:**  
-**Desc. Phys:**  Petite fille (de type loli) aux cheveux longs blanc recolorés en noir. 1m49.  
+**Desc. Phys:**  Petite fille aux cheveux longs blanc recolorés en noir. 1m49.  
 **Histoire:**  
 * Prise de Payhe  
 * Pirates  
