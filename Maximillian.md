@@ -23,7 +23,7 @@ Il préparait un rituel pour se servir du Mot afin d'invoquer une sorte de monst
 * Les enchères  
 Il participa aux enchères, venu avec 4 esclaves zombies. Il fut poussé par le mage de Payhe à acheter une paire de chaussettes autochauffantes à une somme astronomique
 * ???  
-Le Groupe intercepta son convoi afin de récupérer de ses achats aux enchères. Il tenta de s'aider d'un Djin de vent, mais, Le Groupe bénéficiant de la bénédiction du Vent du (? je sais plus lequel), le Djin les rejoigna. Il réussi à s'enfuir malgré que Mog porte un énorme coup à son culte.
+Le Groupe intercepta son convoi afin de récupérer de ses achats aux enchères. Il tenta de s'aider d'un Djin de vent, mais, Le Groupe bénéficiant de la bénédiction du Vent du Nord, le Djin les rejoigna. Il réussi à s'enfuir malgré que Mog porte un énorme coup à son culte.
 * Libération d'Olivia Voldareine  
 Il tenta d'empêcher Le Groupe de briser le champ de protection établi par son église à l'aide d'un des généraux de la Bouche d'Enfer s'apparentant à la putréfaction. Ce sera ce dernier qui le tuera pour la première fois, mort qui déstabilisera grandement son esprit.
 * Exode des habitants des îles  
@@ -44,4 +44,4 @@ Il a eu des différents avec Saya (avant les enchères et durant les enchères) 
 * Nom de l'ami de Thorigg  
 * Nom de l'archiprêtre nécromancien  
 * Nom du général de l'armée des enfer  
-* Nom du vent qui nous a donné la bénédiction  
+* Ajout et édition des liens
