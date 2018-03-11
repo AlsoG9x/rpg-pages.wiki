@@ -20,12 +20,16 @@
   * Furie
   * Colère  
   * Haine
-* Vampires côté Dracul
-  * Radu(l)
-  * Damian
-  * Luka
-  * Princesse
-  * Meli
+* Vampires
+  * Côté Dracul
+    * Radu(l)
+    * Damian
+    * Luka
+    * Princesse
+    * Meli
+  * Côté Olivia
+    * Olivia Voldareinne
+    * Le vampire tueur de vampires
 * Potes
   * Thorrig
   * Cog
