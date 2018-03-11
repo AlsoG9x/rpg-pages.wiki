@@ -44,3 +44,13 @@
 * Bénédiction de l'arbre (des vêtements cools)  
 
 **Compétences :**
+* Naturelles
+* Héritage vampirique
+
+**Langues :**
+* Commun
+* Druidique
+* Vampire
+* Commun du monde de Haine
+* Haut elfique du monde de Haine
+* Haut elfique (à moitié)
