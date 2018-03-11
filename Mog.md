@@ -33,7 +33,7 @@
 
 **Inventaire:**  
 * Armes:
-    * Arbalette - carreaux cristallins et carreaux explosifs
+    * Arbalette de point - carreaux cristallins et carreaux explosifs
     * Westminster - fusil de précision type colt avec des munitions de calibre adapté
     * Dague d'évicération
     * Gantelet aurique
@@ -63,20 +63,24 @@
     * Panopli de discretion en peau de basilic
     * Anneau de discrétion
     * Pendantif en argent ertit de grenat et d'améthyste - collier d'anti-magie rechargable
-    * Dispositif contre les objets à haute vélocité - technologie des iles flottante
+    * Dispositif contre les objets à haute vélocité - technologie des iles flottante  
+
+* Plumes:
+    * Plume irrisé - viens du passé
+    * Plume elfique - acheté durant les enchères
+    * Plume de Radul - plume permettant de partagé ses pouvoir avec quelqu'un, confié à Saya  
 
 * Autres:
     * Potion de précision - fiole vide
     * Set de crochetage
-    * Set de cuisine - ustensils et assésonement
+    * Set de cuisine - ustensiles et assaisonnements
     * Set de poisons
-    * Plume irrisé - viens du passé
-    * Plume de Radul - plume permettant de partagé ses pouvoir avec quelqu'un, confié à Saya
     * Titre de propriété de Payhe
     * Pierre de téléportation vers Payhe
     * Set d'alchimie
     * Set d'affutage et d'entretein des armes
-    * Graine de la gardienne de la tour horloge - doit être replanté  
+    * Graine de la gardienne de la tour horloge - doit être replanté
+    * Tableau à la comète - acheté durant les enchères dont le viel homme de la mer (nom ??) a peint une copie
 
 **Aptitudes:**  
 
