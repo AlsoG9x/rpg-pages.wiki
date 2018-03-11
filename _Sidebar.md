@@ -25,3 +25,4 @@
   * [Iles flotantes](https://github.com/AlsoG9x/rpg-pages/wiki/Chute-des-%C3%AEles-flotantes)
   * Exode
   * Reconquête de l'Est
+* [To-do list](https://github.com/AlsoG9x/rpg-pages/wiki/To-do-list)
