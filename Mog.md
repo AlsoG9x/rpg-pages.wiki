@@ -59,14 +59,14 @@
 * Equipement: 
     * Anneau de sangromancie - permet de voir les trace du sang à travers les murs
     * Chevalière - porte le sceau officiel de Mog
-    * Pip en ivoire et or
+    * Pipe en ivoire et or
     * Anneau de bois d'Olivia Voldareine - a fusionné avec mon bras, me rend entièrement innifugé
     * Vetement change-forme - peut prendre la forme souhaité, résistant au tranchant
     * Gants de crochetage
-    * Panopli de discretion en peau de basilic
+    * Panoplie de discretion en peau de basilic
     * Anneau de discrétion
-    * Pendantif en argent ertit de grenat et d'améthyste - collier d'anti-magie rechargable
-    * Dispositif contre les objets à haute vélocité - technologie des iles flottante  
+    * Pendantif en argent sertit de grenat et d'améthyste - collier d'anti-magie rechargable
+    * Dispositif contre les objets à haute vélocité - technologie des iles flottantes  
 
 * Plumes:
     * Plume irrisé - viens du passé
@@ -90,7 +90,7 @@
 * Actifs:
     * Pas léger - annule le bruit, rendu inutile par la cape
     * Dard d'acide, jet d'acide et laser d'acide
-    * Rayon lunire
+    * Rayon lunaire
     * Foudre majeure
     * Boule de feu moyenne
     * Masque de serpent - sort de peur
@@ -99,7 +99,7 @@
     * Oreille interne - désquilibre des ombres
     * Parler aux esprit grâce au masque de peste
     * Forme semi-spectrale
-    * Tache d'encre - entrendre les ombres et se déplacer dedans
+    * Tâche d'encre - entendre les ombres et se déplacer dedans
 
 * Passifs:
     * Sens du sang, trace du sang
