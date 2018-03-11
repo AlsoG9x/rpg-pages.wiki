@@ -58,7 +58,7 @@
   * Pas mal d'anneaux d'airin du géant d'airin
   * Bout d'écorce de l'Arbre
 * Mule dimensionelle
-* Rubrum (carnet 
+* Rubrum (carnet à couverture en cuir rouge qui peut apparaitre/disparaitre à volonté)  
 * Le Tueur d'Ours (Révolver légendaire qui peut percer un ours et même plusieurs ours mis en ligne)  
   * 0 balles mais j'ai vu Thorigg depuis
 * Bénédiction de l'arbre (des vêtements cools)  
@@ -70,13 +70,13 @@
   * Capacité physique accrues (force, vitesse, sens)
   * Affinité avec la glace/magie de glace renforcée
   * Affinité avec le sang/la sangromancie
-  * Capacités de divination (type feeling général (pas sur que ça soit vampirique)
+  * Capacités de divination (type feeling général (pas sur que ça soit vampirique))
   * Hypnose
   * 20 en transformation, à implémenter
 * A trier
   * Pouvoir du diademe du sommeil (sur cible conscentente, fait dormir le temps voulu)  
   * Fils de vie dans le corps (compte plus exactement comme mort, résistance au fau et à la lumière assez grande)  
-  * Transmettre de ma connaissance à quelque chose (appris par le vampire tueur de vampire, uilisé pour écrire dans Rubrum)  
+  * Transmettre de ma connaissance à quelque chose (appris par le vampire tueur de vampire, uilisé pour écrire dans Rubrum, transmettre ma mémoire/pensée en texte)  
 **Langues :**
 * Commun
 * Druidique
