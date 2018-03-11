@@ -37,7 +37,7 @@
     * Princesse
     * Meli
   * Côté Olivia
-    * Olivia Voldareinne
+    * Olivia Voldareine
     * Le vampire tueur de vampires
 * Potes
   * Thorrig
