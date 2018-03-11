@@ -8,8 +8,8 @@
 ***
 
 **TODO:**
-* Histoire (à l'aide du MJ).
-* Dessin qui accompagne la description physique.
+* Histoire (à l'aide du MJ)
+* Dessin qui accompagne la description physique
 
 ***
 
@@ -25,17 +25,17 @@
     * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
 * Compagnon:  
     * [Libre](https://github.com/AlsoG9x/rpg-pages/wiki/Libre)
-    * [Buste](https://github.com/AlsoG9x/rpg-pages/wiki/Buste) - a longtemps vécu à l'intérieur la cape de Mog
-    * [Archiduc](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc) - réminiscence de son esprit à travers le bracelet qu'il a confié à Mog à sa mort.
-    * Serpent corail.
+    * [Buste](https://github.com/AlsoG9x/rpg-pages/wiki/Buste) - a longtemps vécu à l'intérieur de la cape de Mog
+    * [Archiduc](https://github.com/AlsoG9x/rpg-pages/wiki/Archiduc) - réminiscence de son esprit à travers le bracelet qu'il a confié à Mog à sa mort
+    * Serpent corail
 
 **Obj. liés:**  
 * Le Masque (Masque de médecin de peste)
 * La Cape:
-    * Poche - téléporteur de la taille d'une main vers un endroit défini par un rituel.
-    * Lisseret - dimension de poche dans laquelle chaque chose flotte et reste gelé.
-    * Manches - fluidité et discretion des mouvements, les rendant difficile à suivre.
-    * Bouttons de manchette - permet d'aimanté les métaux, surtout ceux sensible à la magie.
+    * Poche - téléporteur de la taille d'une main vers un endroit défini par un rituel
+    * Lisseret - dimension de poche dans laquelle chaque chose flotte et reste gelé
+    * Manches - fluidité et discretion des mouvements, les rendant difficile à suivre
+    * Bouttons de manchette - permet d'aimanté les métaux, surtout ceux sensible à la magie
     * Capuche - discretion, détourne le regard des gens même en pleine lumière
     * Battants arrière - discrétion, réduit tout les bruits
     * Attache du col (non possédé)  
