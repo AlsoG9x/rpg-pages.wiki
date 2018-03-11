@@ -8,7 +8,7 @@
 
 **Née/Mort:**  ?? - Durant la quête d'Olivia Voldareine - Réincarné sous forme de spectre à une date inconnue - Finalement libéré par l'Arbre
 
-**Powerlevel:**  ?
+**Powerlevel:**  Estimé entre niveau 8 et 12 (Saya)  ?  
 
 ***
 
