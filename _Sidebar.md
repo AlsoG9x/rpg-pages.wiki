@@ -1,4 +1,4 @@
-* [Personnes](https://github.com/AlsoG9x/rpg-pages/wiki/Perso)  
+* [Personnes](https://github.com/AlsoG9x/rpg-pages/wiki/Perso)
   * Le groupe  
     * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
     * [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)  
