@@ -110,5 +110,10 @@
     * Oeil Aurique
 
 
-**Langues:**
-Commun, draw, abyssal, runique, base de démonique, base de la langue du monde de haine
+**Langues:**  
+* Commun  
+* Draw  
+* Abyssal  
+* Runique  
+* Quelques mots démonique  
+* Base du commun du monde de haine  
