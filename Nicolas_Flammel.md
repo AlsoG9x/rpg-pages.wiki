@@ -20,6 +20,6 @@ Infodump :
 * a participé à une grande guerre avec la guilde
 * est allé récupérer Chad en bouche d'enfer
 * viendrait d'un autre monde, parfois s'absente pour quelque temps dans ce monde mais quand il revient il aurait pris quelque dizaines voire centaines d'années et gagné une ride
-* a refait le centre de Payhe après l'attaque de (pas sur encore) un des frères de Mog ?
+* a refait le centre de Payhe après l'attaque de (pas sur encore) un des frères de Mog ? Payhe est fait d'un pierre claire (marbre ?) et bien plus résistante à présent.
 * a envoyé le groupe en mission pour ramener les pirates suite au conseil des sages
-* donne aux nouveau membres de la Guilde une "flamme" (j'ai oublié ce qu'elle fait)
+* donne aux nouveau membres de la Guilde une "flamme" (j'ai oublié ce qu'elle fait), permet de demander l'aide de la guilde, voir même se téléporter en cas de danger très important (je crois)
