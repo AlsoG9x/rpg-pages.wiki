@@ -57,6 +57,8 @@
   * Plume d'archonte déchu (Sid)
   * Pas mal d'anneaux d'airin du géant d'airin
   * Bout d'écorce de l'Arbre
+* Mule dimensionelle
+* Rubrum (carnet 
 * Le Tueur d'Ours (Révolver légendaire qui peut percer un ours et même plusieurs ours mis en ligne)  
   * 0 balles mais j'ai vu Thorigg depuis
 * Bénédiction de l'arbre (des vêtements cools)  
@@ -74,6 +76,7 @@
 * A trier
   * Pouvoir du diademe du sommeil (sur cible conscentente, fait dormir le temps voulu)  
   * Fils de vie dans le corps (compte plus exactement comme mort, résistance au fau et à la lumière assez grande)  
+  * Transmettre de ma connaissance à quelque chose (appris par le vampire tueur de vampire, uilisé pour écrire dans Rubrum)  
 **Langues :**
 * Commun
 * Druidique
