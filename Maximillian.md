@@ -39,3 +39,8 @@ Il a eu des différents avec Saya (avant les enchères et durant les enchères) 
 **Obj. liés:**  
 * Corne du Djin de vent (perdue)  
 * Chaussettes autochauffantes (jeté par frustration)   
+
+**A ajouter**
+* Nom de l'ami de Thorigg  
+* Nom de l'archiprêtre nécromancien  
+* Nom du général de l'armée des enfer  
