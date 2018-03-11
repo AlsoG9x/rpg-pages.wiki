@@ -10,8 +10,15 @@
 **Personnalité:**  
 **Desc. Phys:**  Petite fille (de type loli) aux cheveux longs blanc recolorés en noir. 1m49.  
 **Histoire:**  
-**Relations :**  
-* Le Grouoe
+* Prise de Payhe  
+* Pirates  
+* Wendigos
+* Quête perso  
+* Wendigos fin  
+* Îles flotantes  
+* Exode  
+**Relations :**
+* Le Groupe
   * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)
   * Libre  
   * [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)
