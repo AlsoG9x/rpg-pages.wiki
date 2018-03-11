@@ -88,7 +88,7 @@
 **Aptitudes:**  
 
 * Actifs:
-    * Pas léger - annule le bras, rendu inutile par la cape
+    * Pas léger - annule le bruit, rendu inutile par la cape
     * Dard d'acide, jet d'acide et laser d'acide
     * Rayon lunire
     * Foudre majeure
