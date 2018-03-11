@@ -5,7 +5,7 @@
 **Née/Mort:** Il y a ~70 ans -  
 **Powerlevel:** niveau 9  
 
-![Sketch Mog](https://my.mixtape.moe/bmwwhm.png)
+![Sketch Mog](https://my.mixtape.moe/bczrqe.png)
 
 ***
 
