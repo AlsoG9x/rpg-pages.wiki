@@ -1,9 +1,9 @@
-**Nom:**  
-**Race:**  
-**Titre(s):**   
-**Faction:**  
-**Née/Mort:**  
-**Powerlevel:**  
+**Nom:**  Nicolas Flammel
+**Race:**  Humain (apparemment)
+**Titre(s):**   Maître fondateur de la Guilde, l'Alchimiste 
+**Faction:**  Guilde
+**Née/Mort:**  ?/?
+**Powerlevel:**  ??? (bcp)
 
 ***
 
