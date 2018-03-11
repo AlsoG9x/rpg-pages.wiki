@@ -1,9 +1,9 @@
-**Nom:**  Saya  
-**Race:**  Humaine, vampire  
-**Titre(s):**  Premier ministre de Payhe/Ministre du progrès des Trois Cités  
-**Faction:**  Groupe, Vampires, Guilde, Payhe, Druides  
+**Nom:** Saya  
+**Race:** Humaine, vampire  
+**Titre(s):** Premier ministre de Payhe/Ministre du progrès des Trois Cités  
+**Faction:** Le Groupe, Vampires, Guilde, Payhe, Druides  
 **Née/Mort:**  
-**Powerlevel:**  Niveau 9  
+**Powerlevel:** Niveau 9  
 
 ***
 
