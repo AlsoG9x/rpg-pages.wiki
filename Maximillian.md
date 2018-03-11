@@ -44,3 +44,4 @@ Il a eu des différents avec Saya (avant les enchères et durant les enchères) 
 * Nom de l'ami de Thorigg  
 * Nom de l'archiprêtre nécromancien  
 * Nom du général de l'armée des enfer  
+* Nom du vent qui nous a donné la bénédiction  
