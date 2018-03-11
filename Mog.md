@@ -32,58 +32,68 @@
     * Attache du col (non possédé)  
 
 **Inventaire:**  
-* Arbalette - carreaux cristallins et carreaux explosifs
-* Anneau de sangromancie - permet de voir les trace du sang à travers les murs
-* Chevalière - porte le sceau officiel de Mog
-* Westminster - fusil de précision type colt avec des munitions de calibre adapté
-* Set de crochetage
-* Set de cuisine - ustensils et assésonement
-* Set de poisons
-* Dague d'évicération
+* Armes:
+    * Arbalette - carreaux cristallins et carreaux explosifs
+    * Westminster - fusil de précision type colt avec des munitions de calibre adapté
+    * Dague d'évicération
+    * Gantelet aurique
+    * Spectre shamanique
+    * Ceinture d'assassin - kunai empoisonné
+    * Dague nécrotique évolutive - niveau 5
+    * Dague de racine - "root"
+    * Set de dague et coutaux de lancés
+    * Épée d'acide
+    * Épée des iles flottantes - très fine, très tanchante mais très cassante
+    * Épée vampirique démoniaque
+    * Flèche d'emmeraude - utilisation unique, touchera toujours sa cible
 
-* Plume irrisé - viens du passé
-* Plume de Radul - plume permettant de partagé ses pouvoir avec quelqu'un, confié à Saya
-* Titre de propriété de Payhe
-* Pip en ivoire et or
-* Pierre de téléportation vers Payhe
-* Anneau de discrétion
-* Oeil Aurique
-* Gantelet aurique
-* Spectre shamanique
 
-* Anneau de bois d'Olivia Voldareine - a fusionné avec mon bras, me rend entièrement innifugé
-* Vetement change-forme - peut prendre la forme souhaité, résistant au tranchant
-* Gants de crochetage
-* Panopli de discretion en peau de basilic
-* Ceinture d'assassin - kunai empoisonné
-* Set d'alchimie
-* Dague nécrotique évolutive - niveau 5
-* Dague de racine - "root"
-* Set de dague et coutaux de lancés
-* Set d'affutage et d'entretein des armes
-* Pendantif en argent certit de grenat et d'améthyste - collier d'anti-magie rechargable
-* Flèche d'emmeraude - utilisation unique, touchera toujours sa cible
+* Livres:  
+    * Traité sur les boucles mentales - Tome 1 et 2
+    * Livres de médecine - premiers soin et localisation des points vitaux
+    * Journal d'aventurier usé - provenant de la quête de Cygil
 
-* Traité sur les boucles mentales - Tome 1 et 2
-* Livres de médecine - premiers soin et localisation des points vitaux
-* Journal d'aventurier usé - provenant de la quête de Cygil
-* Épée d'acide
-* Épée des iles flottantes - très fine, très tanchante mais très cassante
-* Épée vampirique démoniaque
-* Dispositif contre les objets à haute vélocité - technologie des iles flottante
-* Graine de la gardienne de la tour horloge - doit être replanté  
+* Equipement: 
+    * Anneau de sangromancie - permet de voir les trace du sang à travers les murs
+    * Chevalière - porte le sceau officiel de Mog
+    * Pip en ivoire et or
+    * Anneau de bois d'Olivia Voldareine - a fusionné avec mon bras, me rend entièrement innifugé
+    * Vetement change-forme - peut prendre la forme souhaité, résistant au tranchant
+    * Gants de crochetage
+    * Panopli de discretion en peau de basilic
+    * Anneau de discrétion
+    * Pendantif en argent ertit de grenat et d'améthyste - collier d'anti-magie rechargable
+    * Dispositif contre les objets à haute vélocité - technologie des iles flottante
+
+* Autres:
+    * Potion de précision - fiole vide
+    * Set de crochetage
+    * Set de cuisine - ustensils et assésonement
+    * Set de poisons
+    * Plume irrisé - viens du passé
+    * Plume de Radul - plume permettant de partagé ses pouvoir avec quelqu'un, confié à Saya
+    * Titre de propriété de Payhe
+    * Pierre de téléportation vers Payhe
+    * Set d'alchimie
+    * Set d'affutage et d'entretein des armes
+    * Graine de la gardienne de la tour horloge - doit être replanté  
 
 **Aptitudes:**  
+
 * Actifs:
     * Pas léger - annule le bras, rendu inutile par la cape
     * Dard d'acide, jet d'acide et laser d'acide
+    * Rayon lunire
     * Foudre majeure
     * Boule de feu moyenne
     * Masque de serpent - sort de peur
+    * Gaz de cécité
+    * Bonus de perception et précision
     * Oreille interne - désquilibre des ombres
     * Parler aux esprit grâce au masque de peste
     * Forme semi-spectrale
     * Tache d'encre - entrendre les ombres et se déplacer dedans
+
 * Passifs:
     * Sens du sang, trace du sang
     * Racines et fleurs sur le bras végétal
@@ -93,6 +103,7 @@
     * Symbole du démon argenté - main gauche
     * Jambe mécanique - droite
     * Bras végétal - gauche
+    * Oeil Aurique
 
 
 **Langues:**
