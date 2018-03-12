@@ -10,6 +10,17 @@ Groupe :
 MJ : 
 * nom ville de l'archiprêtre
 
+* Pour Saya :
+  * Nom du :
+    * mec qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Cirno
+    * bête qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Letty
+    * Vampire tueur de vampires
+  * Précisions sur mon affinitée à la glace/magie de glace
+  * Précisions sur tout ce que mes pouvoirs vampiriques 
+  * Implémenter le 20 en transformation
+  * Précisions sur les langages que je connais (au niveau des efliques)
+  * Balles que j'ai récupéré la dernière fois que j'ai parlé avec Thorigg après les iles flotantes
+
 Mog :
 * Evenements de Syrio    :heavy_check_mark:
 * quête perso si envie
