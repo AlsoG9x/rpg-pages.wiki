@@ -2,7 +2,7 @@
 * ‎On reçoit a Payhe un messager qui indique que Mauve a établi camp pas loin d'ici et qu'il veut qu'on aille le voir
 * ‎On va le voir, très formel
 * ‎La nuit sur place on se fait attaquer par des loups runiques, puis Saya fait un duel avec le porteur de Montagne
-* ‎On rentre avec Mauve, il nous immobilise avec Malestrom, Jack se fait égorger sous nos yeux, Payhe est en feu
+* ‎On rentre avec Mauve, il nous immobilise avec Maelstrom, Jack se fait égorger sous nos yeux, Payhe est en feu
 * ‎On se fait mettre aux fers, à ramer dans des bateaux
 * ‎On arrive à une grande île pirate, on a des trucs qui bloquent la magie
 * ‎On participe a des séries de combats dans une arène. On y participe au côté d'un grand nombre de participant, parfois en groupe et parfois seul. C'est une sorte de tournois par élimination. L'arène est parfois Terrestre, parfois aquatique. On devient ami avec deux Draw fort sympatiques mais dont l'un d'entre eux finira par mourrir.
