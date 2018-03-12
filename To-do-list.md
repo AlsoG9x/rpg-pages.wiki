@@ -12,9 +12,12 @@ MJ :
 
 * Pour Saya :
   * Nom du :
-    * mec qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Cirno
+    * Mec chez qui je vivais dans le monde de Haine
+    * Son fils
+    * mec qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Cirno (apparemment Séomane)
     * bête qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Letty
     * Vampire tueur de vampires
+    * Le fils (pas biologique) de Radu c'est bien Luka écrit comme ça ?
   * Précisions sur mon affinitée à la glace/magie de glace
   * Précisions sur tout ce que mes pouvoirs vampiriques 
   * Implémenter le 20 en transformation
