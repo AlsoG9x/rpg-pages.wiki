@@ -1,5 +1,5 @@
 * [Personnes](https://github.com/AlsoG9x/rpg-pages/wiki/Perso)
-  * Le groupe
+  * Le Groupe
     * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
     * [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)  
     * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)  
@@ -12,6 +12,7 @@
     * [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe)
     * [Syrio](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(Ville))  
 * Evènements
+  * [Pré-conseil des sages](https://github.com/AlsoG9x/rpg-pages/wiki/Pr%C3%A9-conseil-des-sages)
   * Conseil des sages
   * Arc Pirates
     * Mauve à Payhe
