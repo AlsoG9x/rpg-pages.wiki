@@ -46,6 +46,10 @@
   * Empereur légitime
   * Le mec qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Cirno
   * La bête qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Letty
+  * Mec chez qui j'ai vécu
+* Monde de Haine
+  * Mec chez qui je vivais (pas sur qu'il soit encore vivant)
+  * Son fils 
 
 **Inventaire :**  
 * Sac qui contient un escpace de 5\*5\*5
