@@ -15,8 +15,7 @@
   * [Pré-conseil des sages](https://github.com/AlsoG9x/rpg-pages/wiki/Pr%C3%A9-conseil-des-sages)
   * Conseil des sages
   * Arc Pirates
-    * Mauve à Payhe
-    * Ile
+    * [Mauve](https://github.com/AlsoG9x/rpg-pages/wiki/Mauve)
     * Emeraude
     * Rubis
   * Wendigos
