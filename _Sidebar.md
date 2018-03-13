@@ -18,7 +18,7 @@
     * [Mauve](https://github.com/AlsoG9x/rpg-pages/wiki/Mauve)
     * Emeraude
     * Rubis
-  * Wendigos
+  * [Wendigos](https://github.com/AlsoG9x/rpg-pages/wiki/Wendigos-(Arc))
     * Urba Grande
     * Villages
     * Prise de la ville/résolution
