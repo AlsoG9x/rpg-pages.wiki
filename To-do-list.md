@@ -1,5 +1,6 @@
 Groupe : 
 * évènements à compléter :
+  * Avant les Pirates
   * Pirates (tout l'arc, donc mentionner fille, Mauve fille, bateau, ile pirate, arène, deux gros démons, emeraude, rubis, transition wendigos)
   * Wendigos (commence à Guilde quand on nous parle du mec qui fume, fini au retour à la guilde après même si techniquement est un sous arc des pirates)
   * Prise de Payhe
