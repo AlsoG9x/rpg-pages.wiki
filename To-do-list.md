@@ -34,3 +34,6 @@ Nergal (à modifier peut être) :
 
 Saya :
 * quête perso
+* Historique
+* Finir compétences
+* Ajouter sorts
