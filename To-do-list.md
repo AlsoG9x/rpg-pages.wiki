@@ -7,7 +7,7 @@ Groupe :
   * Donjon trahison Mog
   * Bataille de Payhe (barbares, homme des sables, etc...)
   * Histoire de Payhe :heavy_check_mark: 
-  * Cygil (?)
+  * Cygil (?) - Nom à vérifier (orthographe du nom)
   * Neptune
 
 MJ : 
