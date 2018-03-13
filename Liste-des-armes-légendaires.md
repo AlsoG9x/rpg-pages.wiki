@@ -14,7 +14,7 @@
   * [Mot (Le)](https://github.com/AlsoG9x/rpg-pages/wiki/Le_Mot)
   * [Montagne](https://github.com/AlsoG9x/rpg-pages/wiki/Montagne)
   * [Bolas léonin je crois ?](https://github.com/AlsoG9x/rpg-pages/wiki/Bolas)
-  * [Chance (Gobelin)](https://github.com/AlsoG9x/rpg-pages/wiki/Chance)
+  * [Chance (Gobelin)](https://github.com/AlsoG9x/rpg-pages/wiki/Chance)  
 *Autres
   * [Clairvoyance](https://github.com/AlsoG9x/rpg-pages/wiki/Clairvoyance)
   * [Joyeuse](https://github.com/AlsoG9x/rpg-pages/wiki/Joyeuse)
