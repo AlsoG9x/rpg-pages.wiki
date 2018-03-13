@@ -14,3 +14,7 @@
 * Jerico
 * Jigstra
 * Vieux samuraï (Ryōma)
+* Chad
+* L'Etudiant (pas sur)
+* Automates de la bibliothèque
+* Nain forgeron (il avait proposé à Saya une arme légendaire)
