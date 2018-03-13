@@ -104,6 +104,9 @@
     * Masque de serpent - sort de peur
     * Gaz de cécité
     * Bonus de perception et précision
+    * 1 000 ans de peur - sort de peur puissant
+    * (Voyage rapide par biais de l'information ?) -- non controlé
+    * Manipulation des boucle mentale -- hacking mentale
     * Oreille interne - désquilibre des ombres
     * Parler aux esprit grâce au masque de peste
     * Forme semi-spectrale
