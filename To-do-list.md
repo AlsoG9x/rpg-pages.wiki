@@ -7,6 +7,8 @@ Groupe :
   * Donjon trahison Mog
   * Bataille de Payhe (barbares, homme des sables, etc...)
   * Histoire de Payhe :heavy_check_mark: 
+  * Cygil (?)
+  * Neptune
 
 MJ : 
 * nom ville de l'archiprêtre
@@ -33,6 +35,7 @@ Nergal (à modifier peut être) :
 * quête perso si envie
 
 Saya :
+* Premier jet Neptune
 * quête perso
 * Historique
 * Finir compétences
