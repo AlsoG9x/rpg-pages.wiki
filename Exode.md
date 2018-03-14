@@ -13,13 +13,13 @@ info dump:
 * Hette fait des diversions avec la garde
 * On passe un marché avec les 3 vampires sur les toits
 * On doit butter le nécro et la femme du couveant
-* Libre accompagne Saya quand elle est appelé par l'arbre, parvient à y rentrer
+* Libre accompagne Saya quand elle est appelé par l'Arbre, parvient à y rentrer
 * Haine accompagne Mog alors qu'il combat des chien avec des lances et le nécromancien
 * Combat
 * Mog tue le nécromancian
-* L'arbre libère le fantome de Maximillian
-* Un avatar du vide sort des tréfonds de la ville, les regligieux pensait que c'était leur dieu
-* La femme du couvent meurt d'une balle tiré par Mog (deuxième essaie je crois)
+* L'Arbre libère le fantome de Maximillian
+* Un avatar du vide sort des tréfonds de la ville, les regligieux pensaient que c'était leur dieu
+* La femme du couvent meurt d'une balle tiré par Mog (deuxième essai je crois)
 * Chad se change en dragon et s'occupe d'envoyer l'avatar dans la mer
 * ...
 * La ville est safe pour l'arrivé de l'éxode ?
