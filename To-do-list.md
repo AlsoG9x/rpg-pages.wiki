@@ -7,7 +7,7 @@ Groupe :
   * Prise de Payhe
   * Donjon trahison Mog
   * Bataille de Payhe (barbares, homme des sables, etc...)
-  * Histoire de Payhe :heavy_check_mark: 
+  * Histoire de Payhe :heavy_check_mark: -- voir [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe)
   * Cygil (?) - Nom à vérifier (orthographe du nom)
   * Neptune
 
@@ -36,7 +36,7 @@ MJ :
     * Faire un point sur mon background ensemble pour que je suis écire une histoire cohérente, surtout que tu m'avais dit que et tu avais écris une page sur la ville dans laquelle j'ai grandi et (j'immagine) mon enfance. D'ailleurs je veux bien le nom de la ville en question aussi.
 
 Mog :
-* Evenements de Syrio    :heavy_check_mark:
+* Evenements de Syrio    :heavy_check_mark: -- voir [Syrio](https://github.com/AlsoG9x/rpg-pages/wiki/Syrio_(ville))
 * quêtes perso si envie
 
 Nergal (à modifier peut être) : 
