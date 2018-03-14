@@ -25,6 +25,6 @@
     * Villages
     * Prise de la ville/résolution
   * [Iles flotantes](https://github.com/AlsoG9x/rpg-pages/wiki/Chute-des-%C3%AEles-flotantes)
-  * Exode
+  * [Exode](https://github.com/AlsoG9x/rpg-pages/wiki/Exode)
   * Reconquête de l'Est
 * [To-do list](https://github.com/AlsoG9x/rpg-pages/wiki/To-do-list)
