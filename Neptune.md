@@ -1,4 +1,4 @@
-* Ville comme Laputa
+* Ville comme Lapiuta
 * Avant d'y arriver pause dans un village je crois ?
 * On y arrive
 * On va voir un armurier sympa
