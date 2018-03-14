@@ -13,6 +13,7 @@ Groupe :
 
 MJ : 
 * nom ville de l'archiprêtre
+* Nom du nécromancien qui vivait dans cette ville
 
 * Pour Saya :
   * Nom du :
