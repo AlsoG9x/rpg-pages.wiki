@@ -19,7 +19,7 @@ info dump:
 * Mog tue le nécromancian
 * L'arbre libère le fantome de Maximillian
 * Un avatar du vide sort des tréfonds de la ville, les regligieux pensait que c'était leur dieu
-* La femme du couvent meurt (comment ?)
+* La femme du couvent meurt d'une balle tiré par Mog (deuxième essaie je crois)
 * Chad se change en dragon et s'occupe d'envoyer l'avatar dans la mer
 * ...
 * La ville est safe pour l'arrivé de l'éxode ?
