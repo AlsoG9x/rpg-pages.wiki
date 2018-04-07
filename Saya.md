@@ -80,7 +80,7 @@
   * 20 en transformation, à implémenter  
 * A trier
   * Pouvoir du diademe du sommeil (sur cible conscentente, fait dormir le temps voulu)  
-  * Fils de vie dans le corps (compte plus exactement comme mort, résistance au fau et à la lumière assez grande)  
+  * Fils de vie dans le corps (compte plus exactement comme mort, résistance au feu et à la lumière assez grande)  
   * Transmettre de ma connaissance à quelque chose (appris par le vampire tueur de vampire, uilisé pour écrire dans Rubrum, transmettre ma mémoire/pensée en texte)  
 
 
