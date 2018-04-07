@@ -64,7 +64,8 @@
 * Mule dimensionelle
 * Rubrum (carnet à couverture en cuir rouge qui peut apparaitre/disparaitre à volonté)  
 * Le Tueur d'Ours (Révolver légendaire qui peut percer un ours et même plusieurs ours mis en ligne)  
-  * 0 balles mais j'ai vu Thorigg depuis
+  * 5 balles
+  * 2 prototypes
 * Bénédiction de l'arbre (des vêtements cools)  
 
 **Compétences :**
