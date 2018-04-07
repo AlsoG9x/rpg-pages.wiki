@@ -77,7 +77,6 @@
   * Affinité avec le sang/la sangromancie
   * Capacités de divination (type feeling général (pas sur que ça soit vampirique))
   * Hypnose
-  * 20 en transformation, à implémenter  
 * A trier
   * Pouvoir du diademe du sommeil (sur cible conscentente, fait dormir le temps voulu)  
   * Fils de vie dans le corps (compte plus exactement comme mort, résistance au feu et à la lumière assez grande)  
