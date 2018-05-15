@@ -8,7 +8,7 @@
 ***
 
 **Personnalité:**  
-**Desc. Phys:**  Petite fille aux cheveux longs blanc recolorés en noir. 1m49.  
+**Desc. Phys:**  Petite fille aux cheveux longs noirs. 1m49.  
 **Histoire:**  
 * Prise de Payhe  
 * Pirates  
@@ -44,14 +44,14 @@
   * Cog
   * Syrio
   * Empereur légitime
-  * Le mec qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Cirno
+  * Seoman
   * La bête qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Letty
-  * Mec chez qui j'ai vécu
 * Monde de Haine
   * Mec chez qui je vivais (pas sur qu'il soit encore vivant)
   * Son fils 
 
 **Inventaire :**  
+* Vêtements changeforme
 * Sac qui contient un escpace de 5\*5\*5
   * 1m³ d'eau
   * Cafetière à l'italienne
@@ -61,12 +61,17 @@
   * Plume d'archonte déchu (Sid)
   * Pas mal d'anneaux d'airin du géant d'airin
   * Bout d'écorce de l'Arbre
+  * 15kg de feuillle de metal ardent,dont 5 appartenant à Nergal
+  * Calice du premier né
+  * Livre qui pue le Nécronomicon
 * Mule dimensionelle
 * Rubrum (carnet à couverture en cuir rouge qui peut apparaitre/disparaitre à volonté)  
 * Le Tueur d'Ours (Révolver légendaire qui peut percer un ours et même plusieurs ours mis en ligne)  
-  * 5 balles
+  * 3 balles
   * 2 prototypes
+  * 1 spéciale
 * Bénédiction de l'arbre (des vêtements cools)  
+* Malédiction du premier né
 
 **Compétences :**
 * Naturelles
@@ -80,7 +85,8 @@
 * A trier
   * Pouvoir du diademe du sommeil (sur cible conscentente, fait dormir le temps voulu)  
   * Fils de vie dans le corps (compte plus exactement comme mort, résistance au feu et à la lumière assez grande)  
-  * Transmettre de ma connaissance à quelque chose (appris par le vampire tueur de vampire, uilisé pour écrire dans Rubrum, transmettre ma mémoire/pensée en texte)  
+  * Transmettre de ma connaissance à quelque chose (appris par le vampire tueur de vampire, uilisé pour écrire dans Rubrum, transmettre ma mémoire/pensée en texte)
+  * Transformation en cigogne (peut être un shoebill 1fois/semaine)
 
 
 **Langues :**
