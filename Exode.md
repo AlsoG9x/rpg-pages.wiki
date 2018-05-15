@@ -23,3 +23,14 @@ info dump:
 * Chad se change en dragon et s'occupe d'envoyer l'avatar dans la mer
 * ...
 * La ville est safe pour l'arrivé de l'éxode ?
+
+**Prise de Syrio :**
+* Mariage de la fille d'un des mec du Triumvirat de Syrio
+* Le mafieux (deuxième mec du Triumvirat) envoie pas mal de gens pour essayer que le mariage ne se fasse pas, et demande au vampire de s'assurer de ça.
+* Le vampire contrôle les gens grace au champ d'anti magie, et l'utilise pour que le mariage se fasse car celà lui permettrait d'avoir l'oeil de la mariée, qui est issue d'une lignée qu'il a développé pour pouvoir retrouver ses sensations.
+* Finalement le vampire accepte que lui, Saya et Rouja bossent ensemble sur son soucis de manque de sensations physiques grâce à ses expériences sur la lignée de Rouja et la pierre d'Olivia
+
+* Le groupe va ensuite à Syrio pour concrètement prendre la ville
+* Saya et Nergal participent à une audience, pour essayer de convaincre Syrio de laisser des terres aux peuple des Iles Flotantes
+* Le Juge (deuxième membre du Triumvirat) et le Marchand (père de la mariée) ont l'air d'accepter, mais le Mafieux refuse complètement et met fin à la séance, et attaque l'auberge où on était (l'aubergiste du coque en pâte à rejoint Payhe et est maintenant au Guildhall).
+* On est emmené dans une sorte de garde à vue, où on découvre que le puit des jardins serait un accès aux coffres de Syrio.
