@@ -89,7 +89,7 @@
   * Fils de vie dans le corps (compte plus exactement comme mort, résistance au feu et à la lumière assez grande)  
   * Transmettre de ma connaissance à quelque chose (appris par le vampire tueur de vampire, uilisé pour écrire dans Rubrum, transmettre ma mémoire/pensée en texte)
   * Transformation en cigogne (peut être un shoebill 1fois/semaine)
-  * Feu follet en moi (ne prends pas plus feu qu'un humain)
+  * Feu follet en moi (ne prends pas plus feu qu'un humain et absorbe une partie des flammes)
 
 **Engagements :**
 * Trouver une terre d'accueil pour la population des îles flotantes
