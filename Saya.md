@@ -53,6 +53,7 @@
 **Inventaire :**  
 * Vêtements changeforme
 * Sac qui contient un escpace de 5\*5\*5
+  * Pierre de mémoires d'Olivia
   * 1m³ d'eau
   * Cafetière à l'italienne
   * Café
@@ -64,6 +65,7 @@
   * 15kg de feuillle de metal ardent,dont 5 appartenant à Nergal
   * Calice du premier né
   * Livre qui pue le Nécronomicon
+  * 2 ou 3 des 3 morceaux pour faire le livre qui peut contenir des bouts de Nécronomicon
 * Mule dimensionelle
 * Rubrum (carnet à couverture en cuir rouge qui peut apparaitre/disparaitre à volonté)  
 * Le Tueur d'Ours (Révolver légendaire qui peut percer un ours et même plusieurs ours mis en ligne)  
