@@ -90,6 +90,10 @@
   * Transmettre de ma connaissance à quelque chose (appris par le vampire tueur de vampire, uilisé pour écrire dans Rubrum, transmettre ma mémoire/pensée en texte)
   * Transformation en cigogne (peut être un shoebill 1fois/semaine)
 
+**Engagements :**
+* Trouver une terre d'accueil pour la population des îles flotantes
+* Aider le vampire et Rouja a faire des recherches sur elle et la pierre d'Olivia pour trouver un moyen qu'il retrouve les sens physiques
+
 
 **Langues :**
 * Commun
