@@ -1,0 +1,1 @@
+Rencontré pour la première fois par Saya lors des évènement de [ville chelou avec les rituels étrange], utilisé par l'archiprêtre Maximillian. Etait utilisé pour essayer d'invoquer des créatures monstrueuses des profondeurs. Est maintenant sous forme d'amphore présumement dans la Guilde, voire dans la chambre de Saya.
