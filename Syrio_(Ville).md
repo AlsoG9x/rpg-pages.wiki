@@ -1,7 +1,7 @@
 **Nom:** Syrio  
 **Population:** 1M (95% humains, 5% autres)  
 **Relation avec les autres villes:**  
-**Dirigeant:** _Triumvirat_ (1 homme, 1 femme, Tohha), 1 homme, Triumvirat (3 hommes)  
+**Dirigeant:** _Triumvirat_ (1 homme, 1 femme, Tohha), 1 homme, Triumvirat (3 hommes)  -> maintenant dirigé par Payhe
 
 ***
 
