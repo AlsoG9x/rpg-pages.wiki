@@ -25,9 +25,11 @@ MJ :
     * Le fils (pas biologique) de Radu c'est bien Luka écrit comme ça ? (de mémoire et de ce que j'ai écrit oui -- signé Mog)
   * Précisions sur mon affinitée à la glace/magie de glace
   * Précisions sur tout ce que mes pouvoirs vampiriques 
-  * Implémenter le 20 en transformation
+  * Implémenter le 20 en transformation -- plus ou moins bon
   * Précisions sur les langages que je connais (au niveau des efliques)
   * Balles que j'ai récupéré la dernière fois que j'ai parlé avec Thorigg après les iles flotantes
+  * Nouveau Bear Killer
+  * Bouquin et ses capacités
 
 * Pour Mog:
     * Jetter un coup d'oeil à ma fiche perso et me dire si tout est en ordre
@@ -44,7 +46,6 @@ Nergal (à modifier peut être) :
 * quête perso si envie
 
 Saya :
-* Premier jet Neptune
 * quête perso
 * Historique
 * Finir compétences
