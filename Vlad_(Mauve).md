@@ -13,6 +13,7 @@
 **Histoire:**  
 **Perso. liés:**  
 * Roi d'Opale
+* Sa fille
 
 **Obj. liés:**  
 * [Maelestrom](https://github.com/AlsoG9x/rpg-pages/wiki/Maelestrom)
