@@ -8,6 +8,8 @@
     * Igg
     * Jericho
     * Papi grisebarbe
+    * Elfe loup runique
+    * Barbare
   * [Payhe](https://github.com/AlsoG9x/rpg-pages/wiki/Payhe)
   * [Armes légendaires](https://github.com/AlsoG9x/rpg-pages/wiki/Liste-des-armes-l%C3%A9gendaires)  
 * Lieux
