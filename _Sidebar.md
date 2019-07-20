@@ -2,7 +2,8 @@
   * Le Groupe
     * [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
     * [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)  
-    * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)  
+    * [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
+    * [Tobias](https://github.com/AlsoG9x/rpg-pages/wiki/Tobias)
   * [La Guilde](https://github.com/AlsoG9x/rpg-pages/wiki/La-Guilde)
     * [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
     * Igg
