@@ -80,7 +80,9 @@
   * Livre qui pue le Nécronomicon
   * 2 ou 3 des 3 morceaux pour faire le livre qui peut contenir des bouts de Nécronomicon
 * Mule dimensionelle
-* Rubrum (carnet à couverture en cuir rouge qui peut apparaitre/disparaitre à volonté)  
+  * Nécessaire de camping pour deux
+  * Une semaine de nourriture qui se conserve bien
+* Rubrum (carnet à couverture en cuir rouge qui peut apparaitre/disparaitre à volonté, organisé et écrit de manière illisible)  
 * Le Tueur d'Ours (Révolver légendaire qui peut percer un ours et même plusieurs ours mis en ligne) (V2 à confirmer)  
   * 3 balles
   * 2 prototypes
