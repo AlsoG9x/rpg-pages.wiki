@@ -78,7 +78,9 @@
   * 15kg de feuillle de metal ardent,dont 5kg appartenant à Nergal
   * Calice du premier né
   * Livre qui pue le Nécronomicon
-  * 2 ou 3 des 3 morceaux pour faire le livre qui peut contenir des bouts de Nécronomicon
+  * 2 ou 3 des 3 morceaux pour faire le livre qui peut contenir des bouts de Nécronomicon (à voir, livre sûrement fini)
+  * Coupes d'échange d'âmes avec manuel
+  * Matériel d'alchimie et livres sur alchimie et magie du Nord
 * Mule dimensionelle
   * Nécessaire de camping pour deux
   * Une semaine de nourriture qui se conserve bien
