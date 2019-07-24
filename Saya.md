@@ -2,7 +2,7 @@
 **Race:** Humaine, vampire  
 **Titre(s):** Premier ministre de Payhe/Ministre du progrès des Trois Cités  
 **Faction:** Le Groupe, Vampires, Guilde, Payhe, Druides  
-**Née/Morte:**  Il y a ~2/3 ans (vampire). Date inconnue (humaine)
+**Née/Morte:**  Il y a ~2/3 ans (vampire). Date inconnue (humaine) 
 **Powerlevel:** Niveau 8  
 
 ***
