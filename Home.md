@@ -7,15 +7,18 @@ Infodump : plein d'infos pas encore triées mais à trier, placées pour pas qu'
 
 # Univers
 ## Personnages :
-### [Template Perso](https://github.com/AlsoG9x/rpg-pages/wiki/Template_Perso)  
-- [Radul](https://github.com/AlsoG9x/rpg-pages/wiki/Radul)
+### [Template Perso](https://github.com/AlsoG9x/rpg-pages/wiki/Template_Perso)
+- [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
+- [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)  
 - [Saya](https://github.com/AlsoG9x/rpg-pages/wiki/Saya)
+- [Tobias](https://github.com/AlsoG9x/rpg-pages/wiki/Tobias)
+- [Tohha](https://github.com/AlsoG9x/rpg-pages/wiki/Tohha)
+- [Radul](https://github.com/AlsoG9x/rpg-pages/wiki/Radul)
 - [Thorrig](https://github.com/AlsoG9x/rpg-pages/wiki/Thorrig)
 - [Nergal](https://github.com/AlsoG9x/rpg-pages/wiki/Nergal)
 - [Nicolas Flammel](https://github.com/AlsoG9x/rpg-pages/wiki/Nicolas_Flammel)
 - [Jerico](https://github.com/AlsoG9x/rpg-pages/wiki/Jercio)
-- [Mog](https://github.com/AlsoG9x/rpg-pages/wiki/Mog)  
-- [Tohha](https://github.com/AlsoG9x/rpg-pages/wiki/Tohha)
+
 
 _voir [Liste des personnages d'Adelirium](https://github.com/AlsoG9x/rpg-pages/wiki/Perso)_
 
