@@ -39,16 +39,29 @@
   * Côté Olivia
     * Olivia Voldareine
     * Le vampire tueur de vampires
+  * Descendance
+    * Gamin wendigo
+    * Gamine îles flotantes torturée
 * Potes
   * Thorrig
   * Cog
   * Syrio
-  * Empereur légitime
-  * Seoman
+  * Empereur légitime de l'empire de l'Est
+  * Automate bibliothèque de la Guilde
+  * Seoman (monde de Haine, maitrise de glace)
   * La bête qui fait de la glace dont j'ai oublié le nom donc on va l'appeller Letty
+  * Barbare
 * Monde de Haine
   * Mec chez qui je vivais (pas sur qu'il soit encore vivant)
-  * Son fils 
+  * Son fils
+  * Roi des elfes 
+* Autres
+  * Fille épine accéder monde de Haine
+  * Reine mère (îles flotantes)
+  * Capitaine Jack (décédé)
+  * Archiduc des îles flotantes (décédé)
+  * Max (Archiprêtre, décédé)
+  * Maitre de corvée (devait m'aider à retrouver Furie contre ma vie, de n'a pas aidé)
 
 **Inventaire :**  
 * Vêtements changeforme
@@ -57,18 +70,18 @@
   * 1m³ d'eau
   * Cafetière à l'italienne
   * Café
-  * Quelques litres d'alcool
+  * Quelques litres d'alcool de navet de Payhe
   * Plume de Radu
   * Plume d'archonte déchu (Sid)
   * Pas mal d'anneaux d'airin du géant d'airin
   * Bout d'écorce de l'Arbre
-  * 15kg de feuillle de metal ardent,dont 5 appartenant à Nergal
+  * 15kg de feuillle de metal ardent,dont 5kg appartenant à Nergal
   * Calice du premier né
   * Livre qui pue le Nécronomicon
   * 2 ou 3 des 3 morceaux pour faire le livre qui peut contenir des bouts de Nécronomicon
 * Mule dimensionelle
 * Rubrum (carnet à couverture en cuir rouge qui peut apparaitre/disparaitre à volonté)  
-* Le Tueur d'Ours (Révolver légendaire qui peut percer un ours et même plusieurs ours mis en ligne)  
+* Le Tueur d'Ours (Révolver légendaire qui peut percer un ours et même plusieurs ours mis en ligne) (V2 à confirmer)  
   * 3 balles
   * 2 prototypes
   * 1 spéciale
@@ -85,15 +98,18 @@
   * Capacités de divination (type feeling général (pas sur que ça soit vampirique))
   * Hypnose
 * A trier
-  * Pouvoir du diademe du sommeil (sur cible conscentente, fait dormir le temps voulu)  
+  * Pouvoir du diademe du sommeil (sur cible consentente, fait dormir le temps voulu)  
   * Fils de vie dans le corps (compte plus exactement comme mort, résistance au feu et à la lumière assez grande)  
   * Transmettre de ma connaissance à quelque chose (appris par le vampire tueur de vampire, uilisé pour écrire dans Rubrum, transmettre ma mémoire/pensée en texte)
   * Transformation en cigogne (peut être un shoebill 1fois/semaine)
   * Feu follet en moi (ne prends pas plus feu qu'un humain et absorbe une partie des flammes)
+  * Injection anti lumière de Radu
 
 **Engagements :**
 * Trouver une terre d'accueil pour la population des îles flotantes
 * Aider le vampire et Rouja a faire des recherches sur elle et la pierre d'Olivia pour trouver un moyen qu'il retrouve les sens physiques
+* Aller vivre avec la fille des enfers en bouche d'enfer
+* Syrio (le vampire) me doit de m'entrainer en technique d'ombre
 
 
 **Langues :**
