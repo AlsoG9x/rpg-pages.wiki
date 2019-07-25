@@ -64,7 +64,7 @@
   * Maitre de corvée (devait m'aider à retrouver Furie contre ma vie, de n'a pas aidé)
 
 **Inventaire :**  
-* Vêtements changeforme
+* Vêtements changeforme (Détruits ?)
 * Sac qui contient un escpace de 5\*5\*5
   * Pierre de mémoires d'Olivia
   * 1m³ d'eau
